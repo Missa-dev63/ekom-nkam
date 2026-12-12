@@ -29,7 +29,7 @@ export function TextReveal({
       <motion.span
         aria-hidden="true"
         className="inline"
-        initial="hidden"
+        initial={false}
         whileInView="show"
         viewport={{ once: true, amount: "some", margin: "0px 0px -40px 0px" }}
         transition={{ staggerChildren: 0.04, delayChildren: delay }}
@@ -62,7 +62,7 @@ export function LineReveal({
   return (
     <div className={cn("overflow-hidden", className)}>
       <motion.div
-        initial={{ y: "100%", opacity: 0 }}
+        initial={false}
         whileInView={{ y: "0%", opacity: 1 }}
         viewport={{ once: true, amount: "some", margin: "0px 0px -40px 0px" }}
         transition={{ duration: duration.base, delay, ease: easeOutExpo }}

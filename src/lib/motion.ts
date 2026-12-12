@@ -52,7 +52,7 @@ export const staggerContainer = {
 };
 
 export const heroItem = {
-  hidden: { opacity: 0, y: 42, filter: "blur(8px)" },
+  hidden: { opacity: 1, y: 0, filter: "blur(0px)" },
   show: {
     opacity: 1,
     y: 0,
@@ -62,7 +62,7 @@ export const heroItem = {
 };
 
 export const wordItem = {
-  hidden: { y: "110%", rotate: 4, opacity: 0 },
+  hidden: { y: "0%", rotate: 0, opacity: 1 },
   show: {
     y: "0%",
     rotate: 0,

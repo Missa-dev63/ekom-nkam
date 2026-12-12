@@ -31,18 +31,25 @@ export function PageHero({
         <>
           <motion.div
             className="absolute inset-0"
-            initial={reduce ? false : { scale: 1.16 }}
+            initial={false}
             animate={{ scale: 1 }}
             transition={{ duration: 1.6, ease: easeOutExpo }}
           >
-            <Image src={image} alt="" fill className="object-cover" sizes="100vw" priority />
+            <Image
+              src={image}
+              alt=""
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 1280px"
+              priority
+            />
           </motion.div>
           <div className="absolute inset-0 bg-ink/80" />
         </>
       ) : null}
       <Container wide className="relative pb-16 pt-28 sm:pb-24 sm:pt-36">
         <motion.div
-          initial="hidden"
+          initial={false}
           animate="show"
           variants={
             reduce

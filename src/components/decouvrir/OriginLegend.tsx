@@ -61,7 +61,7 @@ export function OriginLegend() {
             <motion.li
               key={beat.n}
               className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12"
-              initial={reduce ? false : { opacity: 0, y: 36 }}
+              initial={reduce ? false : { opacity: 0.92, y: 14 }}
               whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.35 }}
               transition={{ duration: duration.base, delay: i * 0.04, ease: easeOutExpo }}

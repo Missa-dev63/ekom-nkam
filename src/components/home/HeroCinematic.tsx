@@ -44,7 +44,7 @@ export function HeroCinematic({
       <motion.div
         className="absolute inset-0 will-change-transform"
         style={reduce ? undefined : { y: imgY, scale: imgScale }}
-        initial={reduce ? false : { scale: 1.08 }}
+        initial={false}
         animate={{ scale: 1.02 }}
         transition={{ duration: 1.8, ease: easeOutExpo }}
       >
@@ -53,9 +53,9 @@ export function HeroCinematic({
           alt="Vue aérienne des chutes d’Ekom-Nkam et de la forêt tropicale du Moungo"
           fill
           priority
-          quality={90}
+          quality={75}
           className="object-cover object-center"
-          sizes="100vw"
+          sizes="(max-width: 768px) 100vw, 1280px"
         />
       </motion.div>
 
@@ -74,7 +74,7 @@ export function HeroCinematic({
       >
         <Container wide className="pb-12 pt-28 sm:pb-16">
           <motion.p
-            initial={reduce ? false : { opacity: 0, y: 12 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: easeOutExpo }}
             className="label-caps text-cream/80"
@@ -83,7 +83,7 @@ export function HeroCinematic({
           </motion.p>
 
           <motion.h1
-            initial={reduce ? false : { opacity: 0, y: 24 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 0.08, ease: easeOutExpo }}
             className="display-hero mt-4 text-cream"
@@ -93,7 +93,7 @@ export function HeroCinematic({
 
           <div className="mt-8 flex flex-col justify-between gap-8 border-t border-cream/25 pt-6 sm:flex-row sm:items-end">
             <motion.p
-              initial={reduce ? false : { opacity: 0, y: 14 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.18, ease: easeOutExpo }}
               className="max-w-lg font-display text-xl italic text-cream/90 sm:text-2xl"
@@ -102,7 +102,7 @@ export function HeroCinematic({
             </motion.p>
 
             <motion.div
-              initial={reduce ? false : { opacity: 0, y: 14 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.26, ease: easeOutExpo }}
               className="flex flex-wrap items-center gap-8"
