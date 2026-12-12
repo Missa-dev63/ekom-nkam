@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "koki",
+    "title": "Koki",
+    "subtitle": "Gâteau de cornille du Moungo",
+    "body": "Plat emblématique de la culture Mbo’o du département du Moungo : graines de cornille, huile de palme rouge, piment, cuits dans des feuilles de bananier. Souvent servi avec du plantain. Au village, l’huile rouge au pressoir traditionnel reste au cœur de la table.",
+    "image": "/images/gastronomie/koki-assiette.jpg",
+    "status": "verified"
+  },
+  {
+    "slug": "huile-rouge",
+    "title": "Huile rouge",
+    "subtitle": "Pressoir traditionnel",
+    "body": "L’huile de palme rouge, extraite selon des savoir-faire locaux, colore et parfume koki, sauces et légumes. Elle fait partie du « Cameroun profond » gastronomique encore vivant à Ekom-Nkam et dans le Moungo.",
+    "image": "/images/gastronomie/huile-palme-tayap.jpg",
+    "status": "verified"
+  },
+  {
+    "slug": "plantain",
+    "title": "Banane plantain",
+    "subtitle": "Accompagnement du terroir",
+    "body": "Compagne habituelle du koki et des sauces du Littoral. Bouillie, frite ou braisée, elle structure de nombreuses tables du Moungo.",
+    "image": "/images/gastronomie/plantain.jpg",
+    "status": "verified"
+  },
+  {
+    "slug": "garde-manger",
+    "title": "Garde-manger du village",
+    "subtitle": "Épices, graines et pharmacopée",
+    "body": "La tradition cite encore ekeul, essang-ya, nding, mbông, pepe, njangsang, essey, nguèleng, sissang, epipol, ewolo, n’sey, poivre, kang’wang… Légumes et tubercules rares, cueillette et pharmacopée locale : un patrimoine à découvrir avec des médiateurs, sans promesse médicale.",
+    "image": "/images/gastronomie/noix-palme.jpg",
+    "status": "pending"
+  },
+  {
+    "slug": "preparation-koki",
+    "title": "Préparation du koki",
+    "subtitle": "Savoir-faire local",
+    "body": "La préparation — trempage des cornilles, huile de palme, emballage en feuilles — se transmet dans les familles du Moungo. Des ateliers culinaire + visite des chutes sont parfois proposés depuis Nkongsamba.",
+    "image": "/images/gastronomie/koki-preparation.jpg",
+    "status": "verified"
+  },
+  {
+    "slug": "koki-plantain",
+    "title": "Koki et plantain",
+    "subtitle": "Assiette du Moungo",
+    "body": "L’association koki + plantain (poyo) est une présentation classique. Poissons du Nkam et spécialités sur le site des chutes restent à confirmer localement.",
+    "image": "/images/gastronomie/koki-plantain.jpg",
+    "status": "pending"
+  },
+  {
+    "slug": "njunju",
+    "title": "Njunju bottle",
+    "subtitle": "Boisson traditionnelle",
+    "body": "Boisson traditionnelle encore évoquée dans le Cameroun profond sawa, appréciée en ville comme souvenir du village. Présentée ici comme élément culturel — sans allégation de santé.",
+    "image": "/images/gastronomie/maison-huile-ndanga.jpg",
+    "status": "pending"
+  }
+]

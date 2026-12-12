@@ -1,0 +1,17 @@
+{
+  "name": "Ekom-Nkam",
+  "tagline": "Les chutes de Tarzan, l’âme du Moungo.",
+  "description": "Destination Ekom-Nkam (Baré-Bakem, Moungo, Cameroun) : histoire, culture, danses, gastronomie, restaurants, lieux à voir et chutes de Tarzan.",
+  "locale": "fr_CM",
+  "phone": "+237600000000",
+  "whatsapp": "237600000000",
+  "email": "contact@ekomnkam-tourisme.cm",
+  "address": "Ekom-Nkam, commune de Baré-Bakem, département du Moungo, région du Littoral, Cameroun",
+  "mapsEmbedUrl": "https://maps.google.com/maps?q=5.0728,9.9697&z=6&hl=fr&output=embed",
+  "mapsLink": "https://www.google.com/maps/search/?api=1&query=5.0728,9.9697",
+  "social": {
+    "facebook": "",
+    "instagram": ""
+  },
+  "mintoulUrl": "https://mintoul.gov.cm/"
+}

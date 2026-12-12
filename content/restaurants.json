@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "villa-kleber-table",
+    "name": "Table · Villa Kleber Chollier",
+    "zone": "Mbouroukou · près de Melong",
+    "specialty": "Cuisine locale, produits de la ferme, cadre nature",
+    "note": "Restaurant d’hébergement cité près des chutes. Horaires et menu à confirmer.",
+    "phone": "+237698639297",
+    "whatsapp": "",
+    "status": "pending",
+    "image": "/images/hebergements/cadre-nature.jpg"
+  },
+  {
+    "slug": "africa-village",
+    "name": "Africa Village",
+    "zone": "Nkongsamba",
+    "specialty": "Cuisine camerounaise et africaine",
+    "note": "Adresse urbaine pour prolonger l’excursion. Coordonnées à vérifier avant visite.",
+    "phone": "",
+    "whatsapp": "",
+    "status": "pending",
+    "image": "/images/gastronomie/koki-assiette.jpg"
+  },
+  {
+    "slug": "la-marquise",
+    "name": "Restaurant La Marquise",
+    "zone": "Nkongsamba",
+    "specialty": "Cuisine diversifiée, cadre de référence locale",
+    "note": "Souvent citée à Nkongsamba. Qualité et spécialités à confirmer sur place.",
+    "phone": "+237696073713",
+    "whatsapp": "",
+    "status": "pending",
+    "image": "/images/restaurants/table-terroir.jpg"
+  },
+  {
+    "slug": "the-majesty-food",
+    "name": "The Majesty Food",
+    "zone": "Nkongsamba",
+    "specialty": "Table urbaine",
+    "note": "Référencement provisoire — à confirmer auprès de l’établissement.",
+    "phone": "",
+    "whatsapp": "",
+    "status": "pending",
+    "image": "/images/gastronomie/plantain.jpg"
+  }
+]

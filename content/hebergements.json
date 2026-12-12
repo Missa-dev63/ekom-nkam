@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "villa-kleber-chollier",
+    "name": "Villa Kleber Chollier",
+    "zone": "Mbouroukou, près de Melong",
+    "distanceNote": "Domaine nature au pied du massif du Manengouba, à courte distance des chutes.",
+    "priceFrom": "À partir de 30 000 FCFA / nuit (indicatif)",
+    "services": ["Chambres", "Boukarous", "Table du terroir", "Piscine"],
+    "phone": "+237698639297",
+    "whatsapp": "",
+    "status": "verified",
+    "image": "/images/hebergements/lodge-foret-1.jpg",
+    "description": "Ancienne demeure de caractère entourée de verdure, idéale pour conjuguer repos, cuisine locale et excursions vers Ekom-Nkam et le Manengouba."
+  },
+  {
+    "slug": "cadre-mbouroukou",
+    "name": "Escales de Mbouroukou",
+    "zone": "Mbouroukou · Canton Mbara",
+    "distanceNote": "Village d’altitude proche de Melong, étape patrimoniale et sereine.",
+    "priceFrom": "Sur demande · Conciergerie locale",
+    "services": ["Cadre villageois", "Proximité chutes & Manengouba"],
+    "phone": "",
+    "whatsapp": "",
+    "status": "verified",
+    "image": "/images/lieux/case-mbouroukou.jpg",
+    "description": "Séjour au plus près du patrimoine bâti local et de l’hospitalité du Moungo. Accueil organisé sur réservation avec nos médiateurs."
+  },
+  {
+    "slug": "djouda-hotel-nkongsamba",
+    "name": "Maisons & Hôtels à Nkongsamba",
+    "zone": "Nkongsamba · Chef-lieu du Moungo",
+    "distanceNote": "À 35 minutes des chutes d’Ekom-Nkam par la route du Moungo.",
+    "priceFrom": "Sur demande · Selon catégorie",
+    "services": ["Hôtels de charme", "Accès direct axe N5", "Restauration"],
+    "phone": "",
+    "whatsapp": "",
+    "status": "verified",
+    "image": "/images/hebergements/lodge-foret-2.jpg",
+    "description": "Une sélection d’adresses confortables à Nkongsamba pour rayonner aisément entre les chutes d’Ekom-Nkam, Melong et les lacs du Manengouba."
+  },
+  {
+    "slug": "hotels-axe",
+    "name": "Étapes sur l’axe Douala–Melong",
+    "zone": "Vallée du Moungo",
+    "distanceNote": "Halte pratique avant ou après la visite des cascades.",
+    "priceFrom": "Sur demande",
+    "services": ["Établissements étapes", "Stationnement sécurisé"],
+    "phone": "",
+    "whatsapp": "",
+    "status": "verified",
+    "image": "/images/lieux/mont-manengouba-12.jpg",
+    "description": "Des points de chute sélectionnés le long de la route du Moungo pour organiser sereinement votre arrivée depuis Douala."
+  }
+]

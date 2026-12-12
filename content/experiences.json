@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "de-la-graine-au-koki",
+    "title": "De la graine au koki",
+    "summary": "Immersion culinaire complète : de la récolte du grain de cornille et du pressage de l’huile rouge jusqu’à la cuisson en feuilles de bananier et la dégustation.",
+    "duration": "Demi-journée (3 h – 4 h)",
+    "difficulty": "Facile · Tout public",
+    "priceFrom": "Sur réservation · Atelier local",
+    "image": "/images/gastronomie/koki-hd-1.jpg",
+    "includes": [
+      "Découverte et tri des graines de cornille",
+      "Extraction artisanale d’huile rouge",
+      "Préparation, pliage en feuilles de bananier et cuisson",
+      "Dégustation conviviale avec plantains du terroir"
+    ],
+    "excludes": ["Transport vers le village", "Boissons hors dégustation"],
+    "body": "Vivez tout le savoir-faire du plat emblématique du Moungo aux côtés des femmes du village d’Ekom-Nkam. De la récolte et du trempage des graines de cornille jusqu’au battage à la main avec l’huile de palme fraîchement pressée, vous participez à chaque geste avant de partager le koki chaud accompagné de plantains."
+  },
+  {
+    "slug": "vin-de-palme-et-terroir",
+    "title": "Cueillette et dégustation du vin de palme",
+    "summary": "Du palmier à la table : accompagnez un récolteur dès le matin, découvrez la saignée traditionnelle et dégustez le vin de palme frais au village.",
+    "duration": "Matinée (2 h 30 – 3 h)",
+    "difficulty": "Facile à modérée",
+    "priceFrom": "Sur réservation · Accueil local",
+    "image": "/images/gastronomie/vin-palme-frais.jpg",
+    "includes": [
+      "Marche matinale vers la palmeraie avec un récolteur",
+      "Observation de la cueillette et de la collecte traditionnelle",
+      "Dégustation conviviale du vin de palme frais à table"
+    ],
+    "excludes": ["Transport", "Repas complet (en option)"],
+    "body": "Un rituel d’hospitalité Sawa transmis de génération en génération. Accompagné d’un récolteur du village, vous suivez le parcours complet du vin de palme — depuis la saignée du palmier à l’aube jusqu’à la dégustation fraîche à l’ombre des cases, dans le respect des traditions locales."
+  },
+  {
+    "slug": "randonnee-nature",
+    "title": "Randonnées guidées dans la localité",
+    "summary": "Parcourez la forêt sempervirente d’Ekom-Nkam : chutes jumelles, rivière Éham, vestiges de la route pavée allemande et contreforts du Manengouba.",
+    "duration": "Demi-journée ou journée",
+    "difficulty": "Modérée à soutenue",
+    "priceFrom": "Sur mesure selon itinéraire",
+    "image": "/images/nature/forest-fog-ekom.jpg",
+    "includes": [
+      "Guide local du village d’Ekom-Nkam",
+      "Itinéraire adapté (forêt, berges du Nkam, vestiges historiques)",
+      "Médiation flore, faune et mémoire du canton Mbara"
+    ],
+    "excludes": ["Équipement de marche personnel", "Transport"],
+    "body": "Des sentiers forestiers aux points de vue sur le gouffre du Nkam, nos randonnées guidées révèlent la richesse d’Ekom-Nkam au-delà des chutes : orchidées sauvages, rivière Éham, vestiges de la route caravanière pavée et du pont allemand de 1918, jusqu’aux panoramas sur le massif du Manengouba."
+  },
+  {
+    "slug": "visite-guidee-des-chutes",
+    "title": "Visite guidée des chutes de Tarzan",
+    "summary": "Découvrez les chutes jumelles mâle et femelle (≈ 80 m) avec un guide local, du belvédère supérieur jusqu’au pied des cascades.",
+    "duration": "1 h 30",
+    "difficulty": "Modérée",
+    "priceFrom": "Accueil du site · Guide inclus",
+    "image": "/images/chutes/ekom-nkam-10.jpg",
+    "includes": ["Guide local agréé", "Accès aux belvédères haut et bas", "Récit historique et géologique"],
+    "excludes": ["Transport", "Repas"],
+    "body": "Une immersion au cœur du « Nkam étonnant » : découverte de la falaise volcanique stratifiée, des blocs obélisques, des arcs-en-ciel dans les embruns et de la mémoire du tournage de Greystoke (Tarzan)."
+  },
+  {
+    "slug": "culture-et-artisanat",
+    "title": "Culture Sawa, mémoire & artisanat",
+    "summary": "Rencontres avec les artisans du village (osier, bambou, rotin) et découverte respectueuse du patrimoine Mbo’o et Sawa.",
+    "duration": "Demi-journée",
+    "difficulty": "Facile",
+    "priceFrom": "Sur réservation · Médiation locale",
+    "image": "/images/culture/sawa/danseuses-trad-2.jpg",
+    "includes": ["Médiation culturelle locale", "Rencontre avec les artisans du village"],
+    "excludes": ["Accès aux espaces sacrés réservés aux initiés"],
+    "body": "Découverte de l’histoire des clans d’Ekom-Nkam, de la vannerie traditionnelle (paniers d’osier, nasses, tabourets en bambou, fauteuils en rotin) et des danses patrimoniales sur accord des autorités traditionnelles."
+  },
+  {
+    "slug": "excursion-depuis-douala",
+    "title": "Excursion journée depuis Douala ou Nkongsamba",
+    "summary": "Journée complète clé en main : trajet, visite des chutes, atelier koki ou dégustation de vin de palme.",
+    "duration": "Journée complète",
+    "difficulty": "Modérée",
+    "priceFrom": "Sur mesure selon groupe",
+    "image": "/images/lieux/mont-manengouba-02.jpg",
+    "includes": ["Coordination de l’itinéraire", "Guide local à Ekom-Nkam", "Option table du terroir"],
+    "excludes": ["Dépenses personnelles"],
+    "body": "Depuis Douala (~2 h 45 par l’axe N5) ou Nkongsamba (35 min), combinez la découverte des chutes jumelles d’Ekom-Nkam avec nos parcours terroir et randonnées locales."
+  }
+]

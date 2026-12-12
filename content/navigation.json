@@ -1,0 +1,61 @@
+{
+  "main": [
+    {
+      "label": "Histoire",
+      "href": "/decouvrir/histoire"
+    },
+    {
+      "label": "Découvrir",
+      "href": "/decouvrir",
+      "children": [
+        { "label": "Carte d’identité", "href": "/decouvrir" },
+        { "label": "Histoire et origines", "href": "/decouvrir/histoire" },
+        { "label": "Culture et danses", "href": "/decouvrir/peuples-et-culture" },
+        { "label": "Nature", "href": "/decouvrir/nature" }
+      ]
+    },
+    {
+      "label": "À voir",
+      "href": "/a-voir",
+      "children": [
+        { "label": "Tous les lieux", "href": "/a-voir" },
+        { "label": "Les chutes d’Ekom-Nkam", "href": "/chutes-de-tarzan" },
+        { "label": "Galerie photos", "href": "/galerie" }
+      ]
+    },
+    {
+      "label": "Saveurs",
+      "href": "/gastronomie",
+      "children": [
+        { "label": "Cuisine locale", "href": "/gastronomie" },
+        { "label": "Où manger", "href": "/restaurants" }
+      ]
+    },
+    {
+      "label": "Séjour",
+      "href": "/experiences",
+      "children": [
+        { "label": "Expériences", "href": "/experiences" },
+        { "label": "Où dormir", "href": "/ou-dormir" }
+      ]
+    },
+    {
+      "label": "Infos",
+      "href": "/informations-pratiques",
+      "children": [
+        { "label": "Infos pratiques", "href": "/informations-pratiques" },
+        { "label": "FAQ", "href": "/faq" },
+        { "label": "Actualités", "href": "/actualites" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    }
+  ],
+  "footer": [
+    { "label": "Devenir partenaire", "href": "/devenir-partenaire" },
+    { "label": "Devenir guide", "href": "/devenir-guide" },
+    { "label": "Mentions légales", "href": "/mentions-legales" },
+    { "label": "Confidentialité", "href": "/confidentialite" },
+    { "label": "Conditions", "href": "/conditions" },
+    { "label": "Crédits images", "href": "/credits-images" }
+  ]
+}

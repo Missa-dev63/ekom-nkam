@@ -1,16 +1,44 @@
-# Ekom-Nkam — site vitrine
+# Ekom-Nkam — destination touristique
 
-Prototype éditorial du village d’**Ekom-Nkam** (commune de Baré-Bakem, Moungo, Littoral, Cameroun), centré sur les chutes du Nkam.
+Site de promotion d’**Ekom-Nkam** (Baré-Bakem, Moungo, Cameroun) : histoire, culture et danses, gastronomie, restaurants, lieux à voir, chutes de Tarzan, expériences et hébergements.
 
-## Documentation
+Slogan : **Ekom-Nkam : les chutes de Tarzan, l’âme du Moungo.**
 
-Voir le dossier [`docs/`](docs/) : méthode documentaire, sources S1–S10, fiches par section et collecte de terrain.
+Projet citoyen — hommage au MINTOUL. Ce n’est **pas** un site officiel.
 
-## Développement
+## Stack
+
+Next.js App Router · TypeScript · Tailwind · Framer Motion · GSAP/Lenis · Lucide · react-hook-form + Zod · Nodemailer
+
+## Installation
 
 ```bash
-npm run dev    # http://127.0.0.1:4173
-npm run build  # génère dist/
+npm install
+cp .env.example .env.local
+npm run dev
 ```
 
-Prototype indépendant : aucun mandat de la mairie ni du MINTOUL n’est revendiqué.
+→ [http://127.0.0.1:3000](http://127.0.0.1:3000)
+
+## Contenu éditable
+
+| Sujet | Fichier |
+|---|---|
+| Navigation | `content/navigation.json` |
+| Accueil | `content/home.json` |
+| Lieux à voir | `content/lieux.json` |
+| Gastronomie | `content/gastronomie.json` |
+| Restaurants | `content/restaurants.json` |
+| Expériences | `content/experiences.json` |
+| Hébergements | `content/hebergements.json` |
+| Pages MD | `content/**/*.md` |
+
+Les fiches marquées **À confirmer** attendent une validation terrain (tarifs, restos, contacts).
+
+## Scripts
+
+```bash
+npm run dev
+npm run build
+npm run start
+```

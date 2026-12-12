@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --forest: #1c2b22;
+  --moss: #b8c9b8;
+  --earth: #785a43;
+  --sand: #eae4d8;
+  --cream: #f4f1ea;
+  --ink: #111311;
+  --terracotta: #a65e2e;
+  --river: #3b6978;
+  --muted: #4a4e4b;
+  --muted-soft: #6e736f;
+}
+
+@theme inline {
+  --color-forest: var(--forest);
+  --color-moss: var(--moss);
+  --color-earth: var(--earth);
+  --color-sand: var(--sand);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-terracotta: var(--terracotta);
+  --color-river: var(--river);
+  --color-muted: var(--muted);
+  --color-muted-soft: var(--muted-soft);
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--terracotta) 25%, white);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--terracotta);
+  outline-offset: 3px;
+}
+
+.label-caps {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.text-readable {
+  color: var(--ink);
+}
+
+.text-readable-muted {
+  color: var(--muted);
+}
+
+.display-hero {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3.5rem, 11vw, 9rem);
+  font-weight: 300;
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+}
+
+.display-section {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.25rem, 4.8vw, 4.25rem);
+  font-weight: 300;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.display-quote {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1.32;
+  font-style: italic;
+}
+
+.prose-ekom h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.85rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 400;
+  color: var(--forest);
+}
+
+.prose-ekom p,
+.prose-ekom li {
+  color: var(--muted);
+  line-height: 1.85;
+  font-size: 1.02rem;
+}
+
+.prose-ekom strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.prose-ekom ul {
+  margin: 0.85rem 0 1.25rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.prose-ekom p + p {
+  margin-top: 1.15rem;
+}
+
+.gallery-masonry {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

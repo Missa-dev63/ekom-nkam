@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "title": "Ekom-Nkam",
+    "subtitle": "Les chutes de Tarzan, l’âme du Moungo",
+    "lead": "Une destination vivante : histoire, culture Mbô, mets du terroir, lieux à découvrir — et des cascades d’exception.",
+    "primaryCta": { "label": "Réserver une visite", "href": "/contact" },
+    "secondaryCta": { "label": "Découvrir la destination", "href": "/decouvrir" }
+  },
+  "intro": {
+    "label": "Littoral · Baré-Bakem",
+    "headline": "Ekom-Nkam, don des chutes.",
+    "left": "Village Sawa du Moungo (Baré-Bakem, Littoral) : le Nkam étonnant, peuplement Mbô, hospitalité et paysage des chutes jumelles.",
+    "right": "« Eti mi EKOM ngô » — la tradition orale raconte l’émerveillement du chasseur qui découvrit les chutes. Une carte d’identité à lire, puis à vivre sur place.",
+    "image": "/images/chutes/melong/melong-01.jpg"
+  },
+  "testimonials": [
+    {
+      "quote": "Les chutes sont impressionnantes : brume, forêt et silence. Une excursion inoubliable depuis Douala.",
+      "author": "Amina K.",
+      "role": "Visiteuse — Cameroun"
+    },
+    {
+      "quote": "Au-delà de l’eau, l’accueil et les saveurs du Moungo donnent toute sa richesse à la destination.",
+      "author": "Clara D.",
+      "role": "Voyage — culture & table"
+    },
+    {
+      "quote": "Prévoyez un véhicule adapté pour la piste. La vue depuis la plateforme vaut l’effort.",
+      "author": "Jean-Paul M.",
+      "role": "Randonneur — Nkongsamba"
+    }
+  ]
+}

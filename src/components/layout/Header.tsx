@@ -1,0 +1,251 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useId, useRef, useState } from "react";
+import { ChevronDown, Menu } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import navigation from "../../../content/navigation.json";
+import type { NavItem } from "@/types";
+import { Container } from "@/components/ui/Container";
+import { FullscreenMenu } from "./FullscreenMenu";
+import { cn } from "@/lib/cn";
+import { easeOutExpo } from "@/lib/motion";
+
+const nav = navigation.main as NavItem[];
+const LIGHT_HERO_ROUTES = new Set<string>([]);
+
+function isActive(pathname: string, href: string, children?: NavItem[]) {
+  if (href === "/") return pathname === "/";
+  if (pathname === href || pathname.startsWith(`${href}/`)) return true;
+  return children?.some((child) => pathname === child.href || pathname.startsWith(`${child.href}/`)) ?? false;
+}
+
+function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
+  const pathname = usePathname();
+  const [openPath, setOpenPath] = useState<string | null>(null);
+  const [pinnedByClick, setPinnedByClick] = useState(false);
+  const open = openPath === pathname;
+  const ref = useRef<HTMLDivElement>(null);
+  const closeTimerRef = useRef<number | null>(null);
+  const menuId = useId();
+  const active = isActive(pathname, item.href, item.children);
+  const hasChildren = Boolean(item.children?.length);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (event: MouseEvent) => {
+      if (!ref.current?.contains(event.target as Node)) {
+        setOpenPath(null);
+        setPinnedByClick(false);
+      }
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpenPath(null);
+        setPinnedByClick(false);
+      }
+    };
+    document.addEventListener("mousedown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current) window.clearTimeout(closeTimerRef.current);
+    };
+  }, []);
+
+  const clearCloseTimer = () => {
+    if (closeTimerRef.current) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  };
+
+  const triggerClass = cn(
+    "relative inline-flex items-center gap-1 py-1 text-[0.6875rem] font-medium uppercase tracking-[0.2em] transition-opacity duration-200",
+    solid ? "text-ink/80 hover:text-ink" : "text-cream/85 hover:text-cream",
+    active && (solid ? "text-ink" : "text-cream"),
+  );
+
+  if (!hasChildren) {
+    return (
+      <Link href={item.href} className={triggerClass}>
+        {item.label}
+      </Link>
+    );
+  }
+
+  return (
+    <div
+      ref={ref}
+      className="relative"
+      onMouseEnter={() => {
+        clearCloseTimer();
+        setOpenPath(pathname);
+      }}
+      onMouseLeave={() => {
+        if (pinnedByClick) return;
+        clearCloseTimer();
+        closeTimerRef.current = window.setTimeout(() => setOpenPath(null), 120);
+      }}
+    >
+      <button
+        type="button"
+        className={triggerClass}
+        aria-expanded={open}
+        aria-haspopup="menu"
+        aria-controls={menuId}
+        onClick={() => {
+          clearCloseTimer();
+          if (open && pinnedByClick) {
+            setOpenPath(null);
+            setPinnedByClick(false);
+          } else {
+            setOpenPath(pathname);
+            setPinnedByClick(true);
+          }
+        }}
+      >
+        {item.label}
+        <ChevronDown
+          className={cn("h-3 w-3 opacity-60 transition-transform duration-200", open && "rotate-180")}
+          aria-hidden
+        />
+      </button>
+      <AnimatePresence>
+        {open ? (
+          <motion.div
+            id={menuId}
+            role="menu"
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 4 }}
+            transition={{ duration: 0.18, ease: easeOutExpo }}
+            className="absolute left-1/2 top-full z-50 w-56 -translate-x-1/2 pt-4"
+          >
+            <div className="border border-ink/10 bg-cream py-2 text-ink shadow-xl shadow-ink/5">
+              <Link
+                href={item.href}
+                role="menuitem"
+                className={cn(
+                  "block px-5 py-2.5 text-sm transition hover:bg-sand/70 hover:text-terracotta",
+                  pathname === item.href && "text-terracotta",
+                )}
+                onClick={() => {
+                  setOpenPath(null);
+                  setPinnedByClick(false);
+                }}
+              >
+                {item.label}
+              </Link>
+              <div className="mx-5 my-1 border-t border-ink/10" />
+              {item.children?.map((child) => {
+                if (child.href === item.href) return null;
+                return (
+                  <Link
+                    key={child.href}
+                    href={child.href}
+                    role="menuitem"
+                    className={cn(
+                      "block px-5 py-2.5 text-sm text-muted transition hover:bg-sand/70 hover:text-ink",
+                      pathname === child.href && "font-medium text-ink",
+                    )}
+                    onClick={() => {
+                      setOpenPath(null);
+                      setPinnedByClick(false);
+                    }}
+                  >
+                    {child.label}
+                  </Link>
+                );
+              })}
+            </div>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+export function Header() {
+  const pathname = usePathname();
+  const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
+  const open = menuOpenPath === pathname;
+  const setOpen = (next: boolean) => setMenuOpenPath(next ? pathname : null);
+  const [scrolled, setScrolled] = useState(false);
+
+  const solid = scrolled || LIGHT_HERO_ROUTES.has(pathname);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 48);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  return (
+    <>
+      <header
+        className={cn(
+          "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+          solid
+            ? "h-16 border-b border-ink/10 bg-cream text-ink shadow-xs"
+            : "h-20 bg-gradient-to-b from-ink/65 via-ink/25 to-transparent text-cream",
+        )}
+      >
+        <Container wide className="flex h-full items-center justify-between gap-4">
+          <Link
+            href="/"
+            className={cn(
+              "font-display text-xl tracking-[0.14em] uppercase transition-colors",
+              solid ? "text-ink" : "text-cream",
+            )}
+          >
+            Ekom-Nkam
+          </Link>
+          <nav className="hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
+            {nav.map((item) => (
+              <NavDropdown key={item.href} item={item} solid={solid} />
+            ))}
+          </nav>
+          <div className="flex items-center gap-4">
+            <Link
+              href="/contact"
+              className={cn(
+                "hidden border-b pb-0.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] transition sm:inline-block",
+                solid
+                  ? "border-ink/40 text-ink hover:border-terracotta hover:text-terracotta"
+                  : "border-cream/55 text-cream hover:border-cream",
+              )}
+            >
+              Réserver
+            </Link>
+            <button
+              type="button"
+              className={cn("p-2 lg:hidden", solid ? "text-ink" : "text-cream")}
+              aria-label="Ouvrir le menu"
+              aria-expanded={open}
+              onClick={() => setOpen(true)}
+            >
+              <Menu className="h-5 w-5" />
+            </button>
+          </div>
+        </Container>
+      </header>
+      <FullscreenMenu open={open} onClose={() => setOpen(false)} items={nav} />
+    </>
+  );
+}
