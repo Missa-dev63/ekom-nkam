@@ -93,7 +93,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
     <div>
       {/* Filtres par catégorie */}
       <div
-        className="mb-8 flex flex-wrap items-center gap-2"
+        className="no-scrollbar -mx-5 mb-6 flex flex-nowrap items-center gap-1 overflow-x-auto px-5 sm:mx-0 sm:mb-8 sm:flex-wrap sm:gap-2 sm:overflow-visible sm:px-0"
         role="tablist"
         aria-label="Filtrer la galerie par catégorie"
       >
@@ -115,7 +115,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
                 setLightboxIndex(null);
               }}
               className={cn(
-                "relative border-b-2 px-3 py-2 text-[0.6875rem] font-medium uppercase tracking-[0.18em] transition-colors",
+                "relative shrink-0 whitespace-nowrap border-b-2 px-3 py-2.5 text-[0.6875rem] font-medium uppercase tracking-[0.18em] transition-colors",
                 isActive
                   ? "border-terracotta text-forest"
                   : "border-transparent text-muted hover:text-forest",
@@ -130,13 +130,13 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
       </div>
 
       {/* Grille photo */}
-      <motion.div layout className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <AnimatePresence mode="popLayout">
+      <motion.div layout className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-3">
+        <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((item, idx) => (
             <motion.figure
               layout={!reduce}
               key={item.src}
-              initial={reduce ? false : { opacity: 0, scale: 0.96 }}
+              initial={false}
               animate={{ opacity: 1, scale: 1 }}
               exit={reduce ? undefined : { opacity: 0, scale: 0.96 }}
               transition={{ duration: 0.35, ease: easeOutExpo }}
@@ -153,7 +153,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
                   alt={item.alt}
                   fill
                   className="object-cover transition duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                 <span className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-ink/60 text-cream opacity-0 backdrop-blur-sm transition duration-300 group-hover:opacity-100">

@@ -60,7 +60,7 @@ function MobileSection({
         </Link>
         <button
           type="button"
-          className="p-2 text-cream/85 transition hover:text-moss"
+          className="inline-flex h-11 w-11 items-center justify-center text-cream/85 transition hover:text-moss"
           aria-expanded={expanded}
           aria-label={expanded ? `Replier ${item.label}` : `Déplier ${item.label}`}
           onClick={() => setExpanded((value) => !value)}
@@ -135,7 +135,7 @@ export function FullscreenMenu({
           role="dialog"
           aria-modal="true"
           aria-label="Menu de navigation"
-          className="fixed inset-0 z-[60] flex flex-col bg-forest text-cream lg:hidden"
+          className="fixed inset-0 z-[60] flex h-[100dvh] flex-col bg-forest text-cream lg:hidden"
           initial={{ x: "100%" }}
           animate={{ x: 0 }}
           exit={{ x: "100%" }}
@@ -150,12 +150,15 @@ export function FullscreenMenu({
               type="button"
               onClick={onClose}
               aria-label="Fermer le menu"
-              className="rounded-full p-2 text-cream transition hover:bg-cream/10"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full text-cream transition hover:bg-cream/10"
             >
               <X className="h-6 w-6" />
             </button>
           </div>
-          <nav className="flex flex-1 flex-col overflow-y-auto px-5 pb-10 pt-2" aria-label="Menu mobile">
+          <nav
+            className="flex flex-1 flex-col overflow-y-auto px-5 pt-2 pb-[max(2.5rem,env(safe-area-inset-bottom))]"
+            aria-label="Menu mobile"
+          >
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}

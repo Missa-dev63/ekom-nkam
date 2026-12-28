@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/ui/Container";
 
 const CHAPTERS = [
@@ -46,11 +46,20 @@ const CHAPTERS = [
 
 export function HorizontalShowcase() {
   const reduce = useReducedMotion();
+  const [isDesktop, setIsDesktop] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start start", "end end"],
   });
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const update = () => setIsDesktop(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
 
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-64%"]);
 
@@ -60,27 +69,30 @@ export function HorizontalShowcase() {
       aria-label="Traversée photographique d’Ekom-Nkam"
       className="relative bg-ink text-cream lg:h-[240vh]"
     >
-      <div className="py-16 lg:sticky lg:top-0 lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:overflow-hidden lg:py-0">
-        <Container wide className="mb-8 flex items-end justify-between gap-6">
+      <div className="py-14 lg:sticky lg:top-0 lg:flex lg:h-[100svh] lg:flex-col lg:justify-center lg:overflow-hidden lg:py-0">
+        <Container wide className="mb-6 flex items-end justify-between gap-4 sm:mb-8">
           <div>
             <p className="label-caps text-cream/55">Traversée du Moungo</p>
             <h2 className="display-section mt-2 text-cream">Un territoire, cinq visages</h2>
           </div>
+          <p className="shrink-0 text-[0.65rem] uppercase tracking-[0.18em] text-cream/55 lg:hidden">
+            Glissez →
+          </p>
           <p className="hidden text-xs uppercase tracking-[0.2em] text-cream/50 lg:block">
             Faites défiler pour parcourir →
           </p>
         </Container>
 
-        <div className="overflow-x-auto px-5 lg:overflow-visible lg:px-10">
+        <div className="no-scrollbar snap-x snap-mandatory scroll-pl-5 overflow-x-auto px-5 pb-2 lg:snap-none lg:overflow-visible lg:px-10 lg:pb-0">
           <motion.div
-            style={reduce ? undefined : { x }}
-            className="flex w-max gap-6 lg:gap-10 will-change-transform"
+            style={!reduce && isDesktop ? { x } : undefined}
+            className="flex w-max gap-4 sm:gap-6 lg:gap-10 will-change-transform"
           >
             {CHAPTERS.map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
-                className="group block w-[80vw] shrink-0 sm:w-[58vw] lg:w-[40vw] xl:w-[36vw]"
+                className="group block w-[82vw] shrink-0 snap-start sm:w-[58vw] lg:w-[40vw] xl:w-[36vw]"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-forest/30 lg:aspect-[16/11]">
                   <Image

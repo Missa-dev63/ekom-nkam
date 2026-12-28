@@ -35,20 +35,31 @@ export function ExperiencesEditorial() {
               <Reveal key={exp.slug} delay={index * 0.04} variant="slide-left">
                 <Link
                   href={`/experiences/${exp.slug}`}
-                  className="group grid grid-cols-12 items-center gap-3 px-2 py-7 transition-colors duration-200 hover:bg-sand/60"
+                  className="group flex items-center gap-3.5 px-1 py-5 transition-colors duration-200 hover:bg-sand/60 sm:gap-4 sm:px-2 sm:py-6 lg:grid lg:grid-cols-12 lg:py-7"
                   onMouseEnter={() => setHover(exp.slug)}
                   onFocus={() => setHover(exp.slug)}
                 >
-                  <span className="label-caps col-span-2 text-earth">
+                  <div className="relative h-16 w-20 shrink-0 overflow-hidden bg-sand sm:h-20 sm:w-24 lg:hidden">
+                    <Image
+                      src={exp.image}
+                      alt={exp.title}
+                      fill
+                      className="object-cover"
+                      sizes="96px"
+                    />
+                  </div>
+                  <span className="label-caps hidden text-earth lg:col-span-2 lg:block">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <div className="col-span-8 sm:col-span-9">
-                    <h3 className="font-display text-xl text-forest transition duration-300 group-hover:translate-x-1.5 sm:text-2xl">
+                  <div className="min-w-0 flex-1 lg:col-span-9">
+                    <h3 className="font-display text-lg leading-snug text-forest transition duration-300 group-hover:translate-x-1.5 sm:text-2xl">
                       {exp.title}
                     </h3>
-                    <p className="mt-1 hidden text-sm text-muted md:block">{exp.summary}</p>
+                    <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted sm:text-sm md:line-clamp-none">
+                      {exp.summary}
+                    </p>
                   </div>
-                  <span className="col-span-2 text-right text-forest transition duration-300 group-hover:translate-x-1 group-hover:text-terracotta sm:col-span-1">
+                  <span className="shrink-0 text-right text-forest transition duration-300 group-hover:translate-x-1 group-hover:text-terracotta lg:col-span-1">
                     →
                   </span>
                 </Link>

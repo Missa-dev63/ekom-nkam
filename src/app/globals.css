@@ -77,25 +77,40 @@ body {
   color: var(--muted);
 }
 
+a,
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 .display-hero {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(3.5rem, 11vw, 9rem);
+  font-size: clamp(2.5rem, 9.5vw, 9rem);
   font-weight: 300;
-  line-height: 0.94;
+  line-height: 0.96;
   letter-spacing: -0.025em;
 }
 
 .display-section {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(2.25rem, 4.8vw, 4.25rem);
+  font-size: clamp(1.75rem, 4.8vw, 4.25rem);
   font-weight: 300;
-  line-height: 1.06;
+  line-height: 1.08;
   letter-spacing: -0.02em;
 }
 
 .display-quote {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-size: clamp(1.375rem, 3.2vw, 2.75rem);
   font-weight: 300;
   line-height: 1.32;
   font-style: italic;

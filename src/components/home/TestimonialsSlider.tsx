@@ -73,8 +73,8 @@ export function TestimonialsSlider({
           ) : null}
         </div>
 
-        <div className="relative mt-10 min-h-[14rem] overflow-hidden">
-          <AnimatePresence mode="wait">
+        <div className="relative mt-8 min-h-[12rem] overflow-hidden sm:mt-10 sm:min-h-[14rem]">
+          <AnimatePresence mode="wait" initial={false}>
             <motion.blockquote
               key={`${index}-${current.author}`}
               className="max-w-4xl"
@@ -84,14 +84,14 @@ export function TestimonialsSlider({
               transition={{ duration: duration.fast, ease: easeOutExpo }}
             >
               <p className="display-quote text-forest">« {current.quote} »</p>
-              <div className="mt-8">
+              <div className="mt-6 sm:mt-8">
                 <p className="font-semibold text-forest">{current.author}</p>
                 <p className="label-caps mt-1 text-muted">{current.role}</p>
               </div>
             </motion.blockquote>
           </AnimatePresence>
 
-          <div className="mt-10 flex items-center gap-2.5" role="tablist" aria-label="Sélectionner un témoignage">
+          <div className="mt-6 flex items-center gap-2 sm:mt-10 sm:gap-2.5" role="tablist" aria-label="Sélectionner un témoignage">
             {items.map((item, i) => (
               <button
                 key={item.author + i}
@@ -100,24 +100,28 @@ export function TestimonialsSlider({
                 aria-selected={i === index}
                 aria-label={`Témoignage ${i + 1}`}
                 onClick={() => setIndex(i)}
-                className={cn(
-                  "h-1.5 overflow-hidden rounded-full transition-all duration-300",
-                  i === index ? "w-14 bg-forest/20" : "w-8 bg-forest/20 hover:bg-forest/40",
-                )}
+                className="inline-flex items-center py-3"
               >
-                {i === index ? (
-                  reduce || paused ? (
-                    <span className="block h-full w-full bg-terracotta" />
-                  ) : (
-                    <motion.span
-                      key={`bar-${index}`}
-                      className="block h-full origin-left bg-terracotta"
-                      initial={{ scaleX: 0 }}
-                      animate={{ scaleX: 1 }}
-                      transition={{ duration: AUTOPLAY_MS / 1000, ease: "linear" }}
-                    />
-                  )
-                ) : null}
+                <span
+                  className={cn(
+                    "block h-1.5 overflow-hidden rounded-full transition-all duration-300",
+                    i === index ? "w-14 bg-forest/20" : "w-8 bg-forest/20 hover:bg-forest/40",
+                  )}
+                >
+                  {i === index ? (
+                    reduce || paused ? (
+                      <span className="block h-full w-full bg-terracotta" />
+                    ) : (
+                      <motion.span
+                        key={`bar-${index}`}
+                        className="block h-full origin-left bg-terracotta"
+                        initial={{ scaleX: 0 }}
+                        animate={{ scaleX: 1 }}
+                        transition={{ duration: AUTOPLAY_MS / 1000, ease: "linear" }}
+                      />
+                    )
+                  ) : null}
+                </span>
               </button>
             ))}
           </div>

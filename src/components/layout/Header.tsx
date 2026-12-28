@@ -203,14 +203,14 @@ export function Header() {
           "fixed inset-x-0 top-0 z-50 transition-all duration-300",
           solid
             ? "h-16 border-b border-ink/10 bg-cream text-ink shadow-xs"
-            : "h-20 bg-gradient-to-b from-ink/65 via-ink/25 to-transparent text-cream",
+            : "h-16 bg-gradient-to-b from-ink/70 via-ink/30 to-transparent text-cream lg:h-20",
         )}
       >
-        <Container wide className="flex h-full items-center justify-between gap-4">
+        <Container wide className="flex h-full items-center justify-between gap-3">
           <Link
             href="/"
             className={cn(
-              "font-display text-xl tracking-[0.14em] uppercase transition-colors",
+              "font-display text-lg tracking-[0.14em] uppercase transition-colors sm:text-xl",
               solid ? "text-ink" : "text-cream",
             )}
           >
@@ -221,13 +221,13 @@ export function Header() {
               <NavDropdown key={item.href} item={item} solid={solid} />
             ))}
           </nav>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2.5 sm:gap-4">
             <Link
               href="/contact"
               className={cn(
-                "hidden border-b pb-0.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] transition sm:inline-block",
+                "inline-flex items-center border px-3 py-1.5 text-[0.65rem] font-medium uppercase tracking-[0.16em] transition sm:border-0 sm:border-b sm:px-0 sm:py-0 sm:pb-0.5 sm:text-[0.6875rem] sm:tracking-[0.2em]",
                 solid
-                  ? "border-ink/40 text-ink hover:border-terracotta hover:text-terracotta"
+                  ? "border-ink/35 text-ink hover:border-terracotta hover:text-terracotta"
                   : "border-cream/55 text-cream hover:border-cream",
               )}
             >
@@ -235,7 +235,10 @@ export function Header() {
             </Link>
             <button
               type="button"
-              className={cn("p-2 lg:hidden", solid ? "text-ink" : "text-cream")}
+              className={cn(
+                "-mr-2 inline-flex h-11 w-11 items-center justify-center lg:hidden",
+                solid ? "text-ink" : "text-cream",
+              )}
               aria-label="Ouvrir le menu"
               aria-expanded={open}
               onClick={() => setOpen(true)}

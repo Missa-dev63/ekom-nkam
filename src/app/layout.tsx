@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
@@ -8,6 +8,13 @@ import { getSiteConfig } from "@/lib/site";
 import "./globals.css";
 
 const site = getSiteConfig();
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#1c2b22",
+};
 
 export const metadata: Metadata = createMetadata({
   title: `${site.name} : les chutes de Tarzan, l’âme du Moungo`,

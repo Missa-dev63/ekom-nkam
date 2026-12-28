@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/ui/Container";
 import { easeOutExpo } from "@/lib/motion";
 
@@ -24,12 +24,22 @@ export function HeroCinematic({
   secondaryCta: { label: string; href: string };
 }) {
   const reduce = useReducedMotion();
+  const [isDesktop, setIsDesktop] = useState(false);
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
     offset: ["start start", "end start"],
   });
 
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const update = () => setIsDesktop(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  const enableParallax = !reduce && isDesktop;
   const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "16%"]);
   const imgScale = useTransform(scrollYProgress, [0, 1], [1.02, 1.12]);
   const textY = useTransform(scrollYProgress, [0, 1], ["0%", "-14%"]);
@@ -38,12 +48,12 @@ export function HeroCinematic({
   return (
     <section
       ref={ref}
-      className="relative isolate h-[100svh] min-h-[620px] overflow-hidden bg-ink text-cream"
+      className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink text-cream sm:h-[100svh] sm:min-h-[620px]"
       aria-label="Introduction destination Ekom-Nkam"
     >
       <motion.div
         className="absolute inset-0 will-change-transform"
-        style={reduce ? undefined : { y: imgY, scale: imgScale }}
+        style={enableParallax ? { y: imgY, scale: imgScale } : undefined}
         initial={false}
         animate={{ scale: 1.02 }}
         transition={{ duration: 1.8, ease: easeOutExpo }}
@@ -64,15 +74,15 @@ export function HeroCinematic({
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "linear-gradient(to top, rgba(14,17,15,0.72) 0%, rgba(14,17,15,0.22) 45%, rgba(14,17,15,0.38) 100%)",
+            "linear-gradient(to top, rgba(14,17,15,0.82) 0%, rgba(14,17,15,0.3) 45%, rgba(14,17,15,0.45) 100%)",
         }}
       />
 
       <motion.div
         className="relative z-10 flex h-full flex-col justify-end"
-        style={reduce ? undefined : { y: textY, opacity: textOpacity }}
+        style={enableParallax ? { y: textY, opacity: textOpacity } : undefined}
       >
-        <Container wide className="pb-12 pt-28 sm:pb-16">
+        <Container wide className="pb-10 pt-24 sm:pb-16 sm:pt-28">
           <motion.p
             initial={false}
             animate={{ opacity: 1, y: 0 }}
@@ -86,17 +96,17 @@ export function HeroCinematic({
             initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 0.08, ease: easeOutExpo }}
-            className="display-hero mt-4 text-cream"
+            className="display-hero mt-3 text-cream sm:mt-4"
           >
             {title}
           </motion.h1>
 
-          <div className="mt-8 flex flex-col justify-between gap-8 border-t border-cream/25 pt-6 sm:flex-row sm:items-end">
+          <div className="mt-6 flex flex-col justify-between gap-6 border-t border-cream/25 pt-5 sm:mt-8 sm:flex-row sm:items-end sm:gap-8 sm:pt-6">
             <motion.p
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.18, ease: easeOutExpo }}
-              className="max-w-lg font-display text-xl italic text-cream/90 sm:text-2xl"
+              className="max-w-lg font-display text-lg italic leading-snug text-cream/90 sm:text-2xl"
             >
               {subtitle}
             </motion.p>
@@ -105,17 +115,17 @@ export function HeroCinematic({
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.26, ease: easeOutExpo }}
-              className="flex flex-wrap items-center gap-8"
+              className="flex flex-col items-stretch gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-8"
             >
               <Link
                 href={primaryCta.href}
-                className="border border-cream/70 px-7 py-3.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-cream transition duration-300 hover:bg-cream hover:text-ink"
+                className="inline-flex min-h-[48px] items-center justify-center border border-cream/75 bg-cream/10 px-7 py-3.5 text-center text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-cream backdrop-blur-xs transition duration-300 hover:bg-cream hover:text-ink sm:bg-transparent"
               >
                 {primaryCta.label}
               </Link>
               <Link
                 href={secondaryCta.href}
-                className="border-b border-cream/50 pb-1 text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-cream/90 transition hover:border-cream hover:text-cream"
+                className="inline-flex min-h-[44px] items-center justify-center border-b border-cream/50 pb-1 text-center text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-cream/90 transition hover:border-cream hover:text-cream sm:min-h-0"
               >
                 {secondaryCta.label}
               </Link>
