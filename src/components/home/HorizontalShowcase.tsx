@@ -75,12 +75,6 @@ export function HorizontalShowcase() {
             <p className="label-caps text-forest">Traversée du Moungo</p>
             <h2 className="display-section mt-1.5 text-ink">Un territoire, cinq visages</h2>
           </div>
-          <p className="shrink-0 rounded-full bg-white px-3 py-1 text-xs font-semibold text-forest shadow-xs lg:hidden">
-            Glissez →
-          </p>
-          <p className="hidden rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-forest shadow-xs lg:block">
-            Faites défiler pour explorer →
-          </p>
         </Container>
 
         <div className="no-scrollbar snap-x snap-mandatory scroll-pl-5 overflow-x-auto px-5 pb-4 lg:snap-none lg:overflow-visible lg:px-10 lg:pb-0">

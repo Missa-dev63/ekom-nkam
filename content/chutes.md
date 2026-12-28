@@ -1,9 +1,9 @@
 ---
 title: "Les chutes de Tarzan"
-description: "Les chutes d’Ekom-Nkam — cascades jumelles, fleuve Nkam, Éham, paysage volcanique et héritage cinématographique Greystoke."
+description: "Les chutes d’Ekom-Nkam, cascades jumelles, fleuve Nkam, Éham, paysage volcanique et héritage cinématographique Greystoke."
 ---
 
-Les chutes d’Ekom-Nkam sont l’une des merveilles naturelles du Cameroun. Avec leurs cascades d’environ **80 mètres**, elles offrent un décor entre brume, rochers et forêt dense — le **Nkam étonnant** de la tradition locale.
+Les chutes d’Ekom-Nkam sont l’une des merveilles naturelles du Cameroun. Avec leurs cascades d’environ **80 mètres**, elles offrent un décor entre brume, rochers et forêt dense, le **Nkam étonnant** de la tradition locale.
 
 ## Deux cascades (et l’Éham)
 
@@ -15,7 +15,7 @@ Le site est composé notamment de :
 
 ## Origine du paysage *(hypothèse / récit)*
 
-La tradition et certains récits locaux évoquent une origine très ancienne du relief — mouvements tectoniques, tremblement de terre, formation d’un « environnement martien terrestre ». Ces datations (parfois situées autour de **360 av. J.-C.** dans le récit oral) restent des **hypothèses** : elles ne remplacent pas une étude géologique publiée. Ce qui est tangible pour le visiteur, c’est le paysage actuel.
+La tradition et certains récits locaux évoquent une origine très ancienne du relief, mouvements tectoniques, tremblement de terre, formation d’un « environnement martien terrestre ». Ces datations (parfois situées autour de **360 av. J.-C.** dans le récit oral) restent des **hypothèses** : elles ne remplacent pas une étude géologique publiée. Ce qui est tangible pour le visiteur, c’est le paysage actuel.
 
 ## Anatomie du site
 
@@ -29,7 +29,7 @@ La tradition et certains récits locaux évoquent une origine très ancienne du 
 
 ## Héritage cinématographique
 
-Dans les années 1980, le site a accueilli une partie du tournage africain de ***Greystoke, la légende de Tarzan*** (Christophe Lambert). La « Forêt de Tarzan » désigne aujourd’hui ce cadre. **Aucun extrait, aucune affiche et aucune image du film** ne sont reproduits ici sans autorisation — seulement le paysage et le récit documentaire.
+Dans les années 1980, le site a accueilli une partie du tournage africain de ***Greystoke, la légende de Tarzan*** (Christophe Lambert). La « Forêt de Tarzan » désigne aujourd’hui ce cadre. **Aucun extrait, aucune affiche et aucune image du film** ne sont reproduits ici sans autorisation, seulement le paysage et le récit documentaire.
 
 ## Points de vue et parcours
 

@@ -6,7 +6,7 @@ import { ButtonLink, TextLink } from "@/components/ui/Button";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "Carte d’identité d’Ekom-Nkam — Genèse, histoire, fleuve & culture",
+  title: "Carte d’identité d’Ekom-Nkam, Genèse, histoire, fleuve & culture",
   description:
     "Carte d’identité officielle du village millénaire Sawa d’Ekom-Nkam (canton Mbara, Baré-Bakem, Moungo, Littoral) : genèse, passé glorieux, fleuve Nkam, culture et CODENKAM.",
   path: "/decouvrir",
@@ -41,7 +41,7 @@ const timeline = [
     detail: "Les navigateurs portugais baptisent l’estuaire du Wouri « rivière des crevettes », origine du nom Cameroun.",
   },
   {
-    date: "12–14 juil. 1884",
+    date: "12 à 14 juil. 1884",
     title: "Pacte Germano-Duala",
     detail: "Dr Gustav Nachtigal et les rois King Akwa & King Bell. Route caravanière pavée et pont sur le Nkam.",
   },
@@ -165,7 +165,7 @@ export default function DecouvrirPage() {
                 au cœur de notre cher et beau village chargé d’histoire. »
               </p>
               <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-earth">
-                Olivier Küntz Ebong — Historien, Chargé de la cellule de communication du village
+                Olivier Küntz Ebong, Historien, Chargé de la cellule de communication du village
               </p>
             </div>
           </div>

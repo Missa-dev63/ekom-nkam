@@ -23,7 +23,7 @@ export function HistoryOriginsSection() {
     >
       <Container wide className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
         <Reveal className="lg:col-span-5">
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-sand shadow-[0_14px_40px_rgba(24,34,44,0.09)] lg:aspect-[5/6] lg:max-h-[560px]">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-sand shadow-[0_14px_40px_rgba(24,34,44,0.08)] lg:aspect-[5/6] lg:max-h-[540px]">
             <Image
               src="/images/nature/forest-fog-ekom.jpg"
               alt="Forêt tropicale brumeuse d’Ekom-Nkam dans le canton Mbara"
@@ -31,9 +31,6 @@ export function HistoryOriginsSection() {
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 42vw"
             />
-            <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/50 bg-white/85 px-4 py-2.5 text-xs font-medium text-ink shadow-sm backdrop-blur-md">
-              Canton Mbara · Baré-Bakem · Littoral
-            </div>
           </div>
         </Reveal>
 
@@ -46,7 +43,7 @@ export function HistoryOriginsSection() {
           />
 
           <p className="mt-5 font-display text-xl font-light italic leading-snug text-earth sm:text-2xl">
-            « Eti mi EKOM ngô ! » — Ça m’étonne : le fleuve Nkam devenu merveilleux.
+            « Eti mi EKOM ngô ! » : le fleuve Nkam qui étonne.
           </p>
 
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
@@ -58,20 +55,17 @@ export function HistoryOriginsSection() {
             </p>
             <p className="text-sm leading-relaxed text-muted sm:text-base">
               Du <em>Rio dos Camarões</em> (1472) à la route caravanière pavée et aux vestiges du{" "}
-              <strong className="text-ink">pont allemand détruit en 1918</strong>, la mémoire du village — transmise
-              autour du feu et portée par l’historien <strong className="text-ink">Olivier Küntz Ebong</strong> — unit
+              <strong className="text-ink">pont allemand détruit en 1918</strong>, la mémoire du village, transmise
+              autour du feu et portée par l’historien <strong className="text-ink">Olivier Küntz Ebong</strong>, unit
               fierté Sawa et patrimoine du Littoral.
             </p>
           </div>
 
-          <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-ink/10 pt-6 sm:grid-cols-4">
             {MILESTONES.map((item) => (
-              <div
-                key={item.date}
-                className="rounded-2xl border border-forest/12 bg-sand/90 p-3.5 transition hover:border-forest/30 hover:bg-sand"
-              >
-                <dt className="font-mono text-sm font-bold text-forest">{item.date}</dt>
-                <dd className="mt-1 text-xs leading-snug text-ink/85">{item.label}</dd>
+              <div key={item.date}>
+                <dt className="font-mono text-sm font-semibold text-forest">{item.date}</dt>
+                <dd className="mt-1 text-xs leading-snug text-muted">{item.label}</dd>
               </div>
             ))}
           </dl>

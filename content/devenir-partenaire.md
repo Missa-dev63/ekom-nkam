@@ -9,7 +9,7 @@ Vous êtes hébergeur, restaurateur, transporteur ou prestataire touristique dan
 
 ## CODENKAM et développement
 
-Le **CODENKAM** (Comité de développement d’Ekom-Nkam) rassemble des élites locales, extérieures et de la diaspora autour d’un même objectif : faire évoluer le site éco-touristique vers un **village touristique** durable — accès, services, protection de la nature, rayonnement international (dont la mémoire du tournage *Greystoke* / Tarzan).
+Le **CODENKAM** (Comité de développement d’Ekom-Nkam) rassemble des élites locales, extérieures et de la diaspora autour d’un même objectif : faire évoluer le site éco-touristique vers un **village touristique** durable, accès, services, protection de la nature, rayonnement international (dont la mémoire du tournage *Greystoke* / Tarzan).
 
 Hébergeurs, guides, artisans, restaurateurs et partenaires institutionnels sont les bienvenus pour rejoindre cette dynamique.
 
@@ -23,4 +23,4 @@ Hébergeurs, guides, artisans, restaurateurs et partenaires institutionnels sont
 
 Écrivez-nous via le [formulaire de contact](/contact) en précisant votre activité, votre localisation et vos coordonnées. Les informations publiées sont vérifiées avant mise en ligne.
 
-Projet citoyen de promotion touristique — sans paiement en ligne en version 1.
+Projet citoyen de promotion touristique, sans paiement en ligne en version 1.

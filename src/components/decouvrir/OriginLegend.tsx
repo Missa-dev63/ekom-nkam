@@ -9,7 +9,7 @@ const beats = [
   {
     n: "01",
     title: "Le bruit dans la forêt",
-    text: "Un chasseur Mbo Njeukeu entend un rumble continu. Il croit à une bête fabuleuse — et avance quand même.",
+    text: "Un chasseur Mbo Njeukeu entend un rumble continu. Il croit à une bête fabuleuse, et avance quand même.",
     image: "/images/chutes/foret-tarzan-19.jpg",
     alt: "Forêt dense autour d’Ekom-Nkam",
   },
@@ -23,7 +23,7 @@ const beats = [
   {
     n: "03",
     title: "« Eti mi EKOM ngô ! »",
-    text: "Ça m’étonne ! — l’exclamation devient le nom du lieu : le Nkam étonnant, formidable, merveilleux.",
+    text: "Ça m’étonne ! l’exclamation devient le nom du lieu : le Nkam étonnant, formidable, merveilleux.",
     image: "/images/chutes/melong/melong-07.jpg",
     alt: "Chutes d’Ekom-Nkam dans toute leur hauteur",
   },
@@ -53,7 +53,7 @@ export function OriginLegend() {
           D’où vient le nom Ekom-Nkam
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-cream/75 sm:text-base">
-          Quatre temps du récit transmis de génération en génération — le Nkam qui étonne.
+          Quatre temps du récit transmis de génération en génération, le Nkam qui étonne.
         </p>
 
         <ol className="mt-14 space-y-16 lg:space-y-24">

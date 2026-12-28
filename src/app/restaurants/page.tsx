@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/seo";
 import { whatsappLink } from "@/lib/whatsapp";
 
 export const metadata = createMetadata({
-  title: "Où manger près d’Ekom-Nkam — Tables du Moungo",
+  title: "Où manger près d’Ekom-Nkam, Tables du Moungo",
   description:
     "Tables et adresses gourmandes autour des chutes d’Ekom-Nkam : Nkongsamba, Melong, Mbouroukou et ateliers koki au village.",
   path: "/restaurants",

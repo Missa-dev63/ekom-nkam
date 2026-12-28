@@ -18,7 +18,7 @@ export default function OuDormirPage() {
     <>
       <PageHero
         title="Escales & Hébergements"
-        description="Maisons nature, boukarous et hôtels autour d’Ekom-Nkam — à Mbouroukou, Melong et Nkongsamba."
+        description="Maisons nature, boukarous et hôtels autour d’Ekom-Nkam, à Mbouroukou, Melong et Nkongsamba."
         image="/images/hebergements/lodge-foret-1.jpg"
         tone="forest"
       />

@@ -18,7 +18,7 @@ import type {
   Stay,
 } from "@/types";
 
-/** JSON-only helpers — safe to import from Client Components. */
+/** JSON-only helpers, safe to import from Client Components. */
 
 export function getNavigation() {
   return navigation as { main: NavItem[]; footer: NavItem[] };

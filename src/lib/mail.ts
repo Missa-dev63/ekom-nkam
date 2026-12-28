@@ -26,7 +26,7 @@ export async function sendContactEmail(data: ContactInput) {
   });
 
   const to = process.env.CONTACT_EMAIL!;
-  const subject = `[Ekom-Nkam] Demande de visite — ${data.name}`;
+  const subject = `[Ekom-Nkam] Demande de visite, ${data.name}`;
   const text = [
     `Nom : ${data.name}`,
     `Téléphone / WhatsApp : ${data.phone}`,

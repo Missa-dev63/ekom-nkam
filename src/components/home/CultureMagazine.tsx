@@ -30,7 +30,7 @@ export function CultureMagazine() {
           <SectionLabel>Patrimoine &amp; Légende</SectionLabel>
           <TextReveal
             as="h2"
-            text="Eti mi EKOM ngô — le Nkam qui étonne"
+            text="Eti mi EKOM ngô, le Nkam qui étonne"
             className="display-section text-ink"
             delay={0.05}
           />
@@ -39,7 +39,7 @@ export function CultureMagazine() {
             patrimoniales, clans, hospitalité Sawa et respect des lieux sacrés.
           </p>
           <p className="mt-3 text-base leading-relaxed text-muted">
-            Ngono, Mbelè, artisanat, Ngondo — un territoire culturel à aborder avec des médiateurs
+            Ngono, Mbelè, artisanat, Ngondo, un territoire culturel à aborder avec des médiateurs
             locaux, jamais comme un spectacle.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">

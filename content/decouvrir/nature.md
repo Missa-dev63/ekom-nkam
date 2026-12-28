@@ -27,7 +27,7 @@ Selon les récits locaux et les repères géologiques évoqués autour du site, 
 
 ## Biodiversité, longévité et pharmacopée du terroir
 
-Grâce à cette biodiversité forestière et aquatique préservée, l’homme ekomnkamois vit en symbiose avec son milieu — par l’agriculture, l’élevage, la pêche et la cueillette — et la tradition rapporte une longévité remarquable pouvant dépasser le siècle.
+Grâce à cette biodiversité forestière et aquatique préservée, l’homme ekomnkamois vit en symbiose avec son milieu, par l’agriculture, l’élevage, la pêche et la cueillette, et la tradition rapporte une longévité remarquable pouvant dépasser le siècle.
 
 Le terroir conserve un garde-manger et une **pharmacopée traditionnelle Sawa** prisés des visiteurs en quête du « consommer camerounais » :
 

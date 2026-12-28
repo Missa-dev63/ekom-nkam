@@ -16,7 +16,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata = createMetadata({
   title: "Ekom-Nkam : les chutes de Tarzan, l’âme du Moungo",
   description:
-    "Tourisme Ekom-Nkam Cameroun — histoire, culture, danses, koki, restaurants, lieux à voir, chutes de Tarzan, excursions depuis Douala et Nkongsamba.",
+    "Tourisme Ekom-Nkam Cameroun, histoire, culture, danses, koki, restaurants, lieux à voir, chutes de Tarzan, excursions depuis Douala et Nkongsamba.",
   path: "/",
 });
 

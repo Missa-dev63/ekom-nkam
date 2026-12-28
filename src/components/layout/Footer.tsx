@@ -84,7 +84,7 @@ export function Footer() {
           </ul>
           <div className="mt-6">
             <TextLink href={site.mintoulUrl} external light>
-              Destination Cameroun — MINTOUL
+              Destination Cameroun, MINTOUL
             </TextLink>
           </div>
         </div>
@@ -92,7 +92,7 @@ export function Footer() {
       <div className="border-t border-cream/10">
         <Container wide className="flex flex-col justify-between gap-3 py-6 text-xs leading-relaxed text-cream/60 sm:flex-row sm:items-center">
           <p>
-            Initiative citoyenne de valorisation d’Ekom-Nkam — hommage au Ministère du Tourisme et
+            Initiative citoyenne de valorisation d’Ekom-Nkam, hommage au Ministère du Tourisme et
             des Loisirs du Cameroun (MINTOUL).
           </p>
           <p>

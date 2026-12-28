@@ -38,7 +38,7 @@ export function FutureVillage() {
             <Reveal delay={0.08} className="lg:col-span-5">
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 Ouvert au monde par son site éco-touristique de dimension internationale, Ekom-Nkam
-                aspire à devenir un véritable village touristique moderne — sans jamais renier la
+                aspire à devenir un véritable village touristique moderne, sans jamais renier la
                 forêt ni la mémoire Sawa.
               </p>
             </Reveal>
@@ -49,12 +49,9 @@ export function FutureVillage() {
               <Reveal
                 key={p.title}
                 delay={0.08 * i}
-                className="rounded-3xl border border-ink/6 bg-white p-6 shadow-[0_6px_24px_rgba(24,34,44,0.05)]"
+                className="rounded-3xl bg-white p-6 shadow-[0_6px_24px_rgba(24,34,44,0.04)]"
               >
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-sand font-mono text-xs font-bold text-forest">
-                  0{i + 1}
-                </span>
-                <h3 className="mt-4 font-display text-2xl font-medium text-ink">{p.title}</h3>
+                <h3 className="font-display text-2xl font-medium text-ink">{p.title}</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-muted">{p.text}</p>
               </Reveal>
             ))}
@@ -73,7 +70,7 @@ export function FutureVillage() {
               </TextLink>
             </div>
             <p className="font-display text-base italic text-muted sm:text-right">
-              Récit officiel — Olivier Küntz Ebong, Historien
+              Récit officiel : Olivier Küntz Ebong, Historien
             </p>
           </Reveal>
         </div>

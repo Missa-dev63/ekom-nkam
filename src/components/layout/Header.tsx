@@ -210,11 +210,10 @@ export function Header() {
           <Link
             href="/"
             className={cn(
-              "inline-flex items-center gap-2 font-display text-xl font-medium tracking-[0.08em] uppercase transition-colors",
+              "font-display text-xl font-medium tracking-[0.08em] uppercase transition-colors",
               solid ? "text-ink" : "text-white",
             )}
           >
-            <span className="h-2 w-2 rounded-full bg-forest" aria-hidden />
             Ekom-Nkam
           </Link>
           <nav className="hidden items-center gap-7 lg:flex" aria-label="Navigation principale">

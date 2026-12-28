@@ -46,7 +46,7 @@ Le récit local et les élites regroupées notamment autour du **CODENKAM** (Com
 
 | Projet | Statut indiqué |
 |---|---|
-| Route praticable / bitumage annoncé | Promis / en cours — à vérifier |
+| Route praticable / bitumage annoncé | Promis / en cours, à vérifier |
 | École publique | Cité comme existant / en place |
 | Électrification et éclairage public | Cité comme existant / en place |
 | Adduction d’eau potable | Cité comme existant / en place |

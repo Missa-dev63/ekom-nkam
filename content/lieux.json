@@ -2,7 +2,7 @@
   {
     "slug": "chutes-ekom-nkam",
     "title": "Les chutes d’Ekom-Nkam",
-    "summary": "Deux cascades d’environ 80 mètres au cœur de la forêt — chute mâle (Nkam) et chute femelle (Oham / Éham).",
+    "summary": "Deux cascades d’environ 80 mètres au cœur de la forêt, chute mâle (Nkam) et chute femelle (Oham / Éham).",
     "zone": "Village Ekom-Nkam",
     "image": "/images/chutes/melong/melong-01.jpg",
     "href": "/chutes-de-tarzan",
@@ -11,7 +11,7 @@
   {
     "slug": "vestiges-allemands",
     "title": "Vestiges de la route et du pont",
-    "summary": "Traces de la route caravanière pavée et du pont colonial allemand sur le Nkam — patrimoine à documenter et à protéger.",
+    "summary": "Traces de la route caravanière pavée et du pont colonial allemand sur le Nkam, patrimoine à documenter et à protéger.",
     "zone": "Ekom-Nkam / rives du Nkam",
     "image": "/images/histoire/nachtigal-duala.jpg",
     "href": "/decouvrir/histoire",
@@ -20,7 +20,7 @@
   {
     "slug": "approches-piste",
     "title": "Approche et piste",
-    "summary": "Dernière portion en piste (~9 km) depuis l’axe principal — véhicule adapté recommandé. Projet de bitumage annoncé (à confirmer).",
+    "summary": "Dernière portion en piste (~9 km) depuis l’axe principal, véhicule adapté recommandé. Projet de bitumage annoncé (à confirmer).",
     "zone": "Accès Melong / Baré",
     "image": "/images/lieux/piste-approche.jpg",
     "href": "/informations-pratiques",
@@ -29,7 +29,7 @@
   {
     "slug": "case-mbouroukou",
     "title": "Patrimoine à Mbouroukou",
-    "summary": "Case patrimoniale et cadre villageois proches de Melong — étape culturelle autour des chutes.",
+    "summary": "Case patrimoniale et cadre villageois proches de Melong, étape culturelle autour des chutes.",
     "zone": "Mbouroukou",
     "image": "/images/lieux/case-mbouroukou.jpg",
     "href": "/decouvrir/peuples-et-culture",
@@ -38,7 +38,7 @@
   {
     "slug": "cascade-mboue",
     "title": "Paysages de Mboué",
-    "summary": "Cascades et versants boisés à proximité du village — immersion nature du territoire.",
+    "summary": "Cascades et versants boisés à proximité du village, immersion nature du territoire.",
     "zone": "Mboué / environs",
     "image": "/images/lieux/versant-mboue.jpg",
     "href": "/decouvrir/nature",
@@ -47,7 +47,7 @@
   {
     "slug": "foret-site",
     "title": "Forêt autour des chutes",
-    "summary": "Flore dense, sentiers et microclimat humide — la « Forêt de Tarzan » du site.",
+    "summary": "Flore dense, sentiers et microclimat humide, la « Forêt de Tarzan » du site.",
     "zone": "Site des chutes",
     "image": "/images/chutes/foret-tarzan-19.jpg",
     "href": "/decouvrir/nature",
@@ -56,7 +56,7 @@
   {
     "slug": "points-de-vue",
     "title": "Plateformes et points de vue",
-    "summary": "Vues depuis le sommet, le flanc et le pied des chutes — escaliers et prudence.",
+    "summary": "Vues depuis le sommet, le flanc et le pied des chutes, escaliers et prudence.",
     "zone": "Site aménagé",
     "image": "/images/chutes/platform-above.jpg",
     "href": "/chutes-de-tarzan",

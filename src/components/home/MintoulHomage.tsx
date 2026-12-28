@@ -42,7 +42,7 @@ export function MintoulHomage() {
             </Magnetic>
           </div>
           <p className="mt-6 text-xs tracking-wide text-muted-soft sm:text-sm">
-            Projet citoyen de promotion touristique — hommage au Ministère du Tourisme et des
+            Projet citoyen de promotion touristique, hommage au Ministère du Tourisme et des
             Loisirs du Cameroun.
           </p>
         </Reveal>

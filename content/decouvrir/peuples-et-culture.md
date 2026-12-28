@@ -12,10 +12,10 @@ La vallée du Nkam a accueilli plusieurs lignages qui composent aujourd’hui le
 - **Les Mbo Njeukeu** : lignage fondateur lié à la découverte des chutes et aux premiers établissements vers 1150 ;
 - **Les Ndidjang** : clan de la famille régnante, originaire de Duala (où ils sont appelés *Bonandjang*) et également présents à Mpaka et Mounko Sundop ;
 - **Les Ndümoué** (*« les peuples d’en haut »*, établis sur les collines du versant droit en venant de Bayon) : rassemblant les lignages **N’nann, Mbonkeng, Mian Seum, Nkekeum** et **Ndidjang**, ils forment la plus grande tribu du village ;
-- **Les Mboué** : arrivés depuis l’autre rive à l’Ouest et installés à la suite des Bayons en limite avec les **Nyabang** — la mémoire orale rappelle d’ailleurs le tribut douloureux payé par les pionniers Mboué sur l’ancienne base militaire allemande minée après 1918 ;
+- **Les Mboué** : arrivés depuis l’autre rive à l’Ouest et installés à la suite des Bayons en limite avec les **Nyabang**, la mémoire orale rappelle d’ailleurs le tribut douloureux payé par les pionniers Mboué sur l’ancienne base militaire allemande minée après 1918 ;
 - **Les Ndènguè** et autochtones : formant ensemble les **Mbomboke**, ou le grand **Nleu Mbo** (*la tête du village*).
 
-Fidèle à l’**hospitalité légendaire Sawa**, le village accueille pacifiquement d’autres communautés — notamment issues des Grassfields, anglophones et Bamiléké — qui vivent aujourd’hui en parfaite harmonie aux côtés des autochtones.
+Fidèle à l’**hospitalité légendaire Sawa**, le village accueille pacifiquement d’autres communautés, notamment issues des Grassfields, anglophones et Bamiléké, qui vivent aujourd’hui en parfaite harmonie aux côtés des autochtones.
 
 ## Danses patrimoniales et festivals
 

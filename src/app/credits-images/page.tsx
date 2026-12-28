@@ -25,7 +25,7 @@ export default function CreditsImagesPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Wikimedia Commons — Ekom Nkam Falls
+            Wikimedia Commons, Ekom Nkam Falls
           </a>{" "}
           et{" "}
           <a

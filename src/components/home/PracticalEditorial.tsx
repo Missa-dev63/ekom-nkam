@@ -6,12 +6,12 @@ import { GoogleMapEmbed } from "@/components/maps/GoogleMapEmbed";
 import { getSiteConfig } from "@/lib/site";
 
 const items = [
-  { n: "01", t: "Depuis Douala", d: "Environ 2 h 30–3 h selon la circulation, puis piste vers le site." },
+  { n: "01", t: "Depuis Douala", d: "Environ 2 h 30 à 3 h selon la circulation, puis piste vers le site." },
   { n: "02", t: "Depuis Nkongsamba", d: "Base pratique ; dernière portion en piste (~9 km)." },
   { n: "03", t: "Meilleure période", d: "Pluies : débit spectaculaire. Sèche : accès et photos souvent plus aisés." },
   { n: "04", t: "Équipement", d: "Chaussures fermées, eau, protection pluie, crème anti-moustiques." },
-  { n: "05", t: "Sécurité", d: "Escaliers et sentiers glissants — guide local recommandé." },
-  { n: "06", t: "Guides", d: "Comités et guides locaux autour du site — tarifs à confirmer sur place." },
+  { n: "05", t: "Sécurité", d: "Escaliers et sentiers glissants, guide local recommandé." },
+  { n: "06", t: "Guides", d: "Comités et guides locaux autour du site, tarifs à confirmer sur place." },
 ];
 
 export function PracticalEditorial() {

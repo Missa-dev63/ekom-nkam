@@ -5,7 +5,7 @@ import { ButtonLink, TextLink } from "@/components/ui/Button";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "Gastronomie — De la graine au koki & vin de palme d’Ekom-Nkam",
+  title: "Gastronomie, De la graine au koki & vin de palme d’Ekom-Nkam",
   description:
     "Parcours culinaire du Moungo : de la récolte du grain jusqu’à la préparation du koki, cueillette et dégustation du vin de palme, huile rouge artisanale et 14 ingrédients millénaires.",
   path: "/gastronomie",
@@ -54,7 +54,7 @@ const palmWineSteps = [
   {
     num: "03",
     title: "Dégustation conviviale à table",
-    text: "De retour au village, partagez ce nectar naturel et légèrement pétillant autour d’une table du terroir — un symbole d’hospitalité et de fraternité Sawa.",
+    text: "De retour au village, partagez ce nectar naturel et légèrement pétillant autour d’une table du terroir, un symbole d’hospitalité et de fraternité Sawa.",
     image: "/images/gastronomie/vin-palme-degustation.jpg",
   },
 ];
@@ -192,8 +192,8 @@ export default function GastronomiePage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
               Grâce à la biodiversité forestière et aquatique du Nkam, le village perpétue des
-              épices, plantes et recettes rares — ainsi que les poissons du fleuve et le célèbre{" "}
-              <em>Njunju Bottle</em> — qui font la richesse du « consommer camerounais ».
+              épices, plantes et recettes rares, ainsi que les poissons du fleuve et le célèbre{" "}
+              <em>Njunju Bottle</em>, qui font la richesse du « consommer camerounais ».
             </p>
           </div>
           <div className="grid grid-cols-2 gap-x-8 gap-y-4 border-t border-ink/15 pt-6 sm:grid-cols-3 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">

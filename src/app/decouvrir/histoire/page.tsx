@@ -12,7 +12,7 @@ import { createMetadata } from "@/lib/seo";
 const doc = getDecouvrirDoc("histoire");
 
 export const metadata = createMetadata({
-  title: "Histoire et origines d’Ekom-Nkam — Genèse Sawa & passé glorieux",
+  title: "Histoire et origines d’Ekom-Nkam, Genèse Sawa & passé glorieux",
   description: doc.description,
   path: "/decouvrir/histoire",
 });
@@ -20,8 +20,8 @@ export const metadata = createMetadata({
 const milestones = [
   { date: "1080", label: "Migrations Sawa depuis le Haut-Nil" },
   { date: "1150", label: "Fondation autour du Nkam par les Mbo Njeukeu" },
-  { date: "1472", label: "Rio dos Camarões — estuaire du Wouri" },
-  { date: "12–14 juil. 1884", label: "Pacte Germano-Duala (Dr Nachtigal, Kings Akwa & Bell)" },
+  { date: "1472", label: "Rio dos Camarões, estuaire du Wouri" },
+  { date: "12 à 14 juil. 1884", label: "Pacte Germano-Duala (Dr Nachtigal, Kings Akwa & Bell)" },
   { date: "1918", label: "Destruction du pont allemand sur le Nkam" },
   { date: "Années 1980", label: "Tournage de Greystoke (Tarzan) aux chutes" },
 ];
@@ -29,11 +29,11 @@ const milestones = [
 const archivePhotos = [
   {
     src: "/images/histoire/nachtigal-duala.jpg",
-    caption: "Mémoire de la période allemande au Kamerun (1884–1918)",
+    caption: "Mémoire de la période allemande au Kamerun (1884 à 1918)",
   },
   {
     src: "/images/chutes/melong/melong-03.jpg",
-    caption: "« Eti mi EKOM ngô ! » — Les chutes découvertes par le chasseur Mbo Njeukeu",
+    caption: "« Eti mi EKOM ngô ! », Les chutes découvertes par le chasseur Mbo Njeukeu",
   },
   {
     src: "/images/culture/sawa/danseuses-trad-2.jpg",
@@ -48,7 +48,7 @@ export default function HistoirePage() {
     <>
       <PageHero
         title="Histoire et origines"
-        description="De la genèse millénaire Sawa (1080) et de la légende du chasseur Mbo Njeukeu jusqu’au pont allemand de 1918 — récit officiel d’Olivier Küntz Ebong."
+        description="De la genèse millénaire Sawa (1080) et de la légende du chasseur Mbo Njeukeu jusqu’au pont allemand de 1918, récit officiel d’Olivier Küntz Ebong."
         image="/images/nature/forest-fog-ekom.jpg"
         tone="forest"
       />
