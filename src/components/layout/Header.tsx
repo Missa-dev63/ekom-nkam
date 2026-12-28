@@ -180,7 +180,7 @@ export function Header() {
   const setOpen = (next: boolean) => setMenuOpenPath(next ? pathname : null);
   const [scrolled, setScrolled] = useState(false);
 
-  const solid = scrolled || LIGHT_HERO_ROUTES.has(pathname);
+  const solid = scrolled || pathname !== "/" || LIGHT_HERO_ROUTES.has(pathname);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 48);
@@ -225,10 +225,10 @@ export function Header() {
             <Link
               href="/contact"
               className={cn(
-                "inline-flex min-h-[38px] items-center justify-center rounded-full px-4 py-1.5 text-xs font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] sm:px-5 sm:py-2",
+                "inline-flex min-h-[38px] items-center justify-center rounded-[3px] px-4 py-2 text-xs font-medium tracking-[0.08em] transition-colors duration-200 sm:px-5",
                 solid
-                  ? "bg-forest text-white hover:bg-earth"
-                  : "bg-[#0ea5e9] text-white hover:bg-[#0284c7]",
+                  ? "bg-forest text-white hover:bg-terracotta"
+                  : "bg-white text-ink hover:bg-[#dce9f2]",
               )}
             >
               Réserver

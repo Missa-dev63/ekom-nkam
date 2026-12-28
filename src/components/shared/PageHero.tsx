@@ -19,11 +19,12 @@ export function PageHero({
 }) {
   const reduce = useReducedMotion();
   const tones = {
-    forest: "bg-gradient-to-b from-[#0ea5e9] to-[#0284c7] text-white",
-    cream: "bg-cream text-forest",
+    forest: "border-b border-ink/10 bg-[#dce9f2] text-ink",
+    cream: "bg-cream text-ink",
     ink: "bg-ink text-cream",
     earth: "bg-earth text-white",
   };
+  const isLightSurface = !image && (tone === "forest" || tone === "cream");
 
   return (
     <section className={cn("relative overflow-hidden", tones[tone], image && "min-h-[48vh]")}>
@@ -64,7 +65,7 @@ export function PageHero({
             <h1
               className={cn(
                 "display-section max-w-4xl",
-                tone === "cream" && !image ? "text-forest" : "text-cream",
+                isLightSurface ? "text-ink" : "text-white",
               )}
             >
               {title}
@@ -75,7 +76,7 @@ export function PageHero({
               variants={reduce ? undefined : heroItem}
               className={cn(
                 "mt-5 max-w-2xl text-base leading-relaxed sm:text-lg",
-                image || tone !== "cream" ? "text-cream" : "text-muted",
+                isLightSurface ? "text-muted" : "text-white/90",
               )}
               transition={{ duration: duration.base, ease: easeOutExpo }}
             >

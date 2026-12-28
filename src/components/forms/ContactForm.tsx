@@ -132,10 +132,10 @@ export function ContactForm({ light = false }: { light?: boolean }) {
           target="_blank"
           rel="noopener noreferrer"
           className={cn(
-            "inline-flex min-h-[46px] items-center justify-center rounded-full border px-5 py-2.5 text-sm font-semibold tracking-wide transition active:scale-[0.98]",
+            "inline-flex min-h-[46px] items-center justify-center rounded-[3px] border px-5 py-3 text-[0.8125rem] font-medium tracking-[0.06em] transition-colors duration-200",
             light
-              ? "border-white/50 bg-white/15 text-white hover:bg-white hover:text-ink"
-              : "border-forest/35 bg-forest/10 text-forest hover:bg-forest hover:text-white",
+              ? "border-white/50 text-white hover:bg-white hover:text-ink"
+              : "border-forest/45 text-forest hover:bg-forest hover:text-white",
           )}
         >
           Écrire sur WhatsApp →

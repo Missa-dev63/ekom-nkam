@@ -3,15 +3,13 @@ import { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 const base =
-  "group relative inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full px-6 py-3 text-sm font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest disabled:opacity-50";
+  "group relative inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-[3px] px-6 py-3 text-[0.8125rem] font-medium tracking-[0.06em] transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta disabled:opacity-50";
 
 const variants = {
-  primary: "bg-forest text-white hover:bg-earth hover:shadow-md",
-  secondary:
-    "border border-white/80 bg-white text-ink hover:bg-sand hover:border-white hover:shadow-md",
-  outline:
-    "border-2 border-forest bg-white/90 text-forest hover:bg-forest hover:text-white hover:shadow-md",
-  ghost: "bg-transparent px-2 py-2 shadow-none text-inherit hover:text-forest",
+  primary: "bg-forest text-white hover:bg-terracotta",
+  secondary: "bg-white text-ink hover:bg-[#dce9f2]",
+  outline: "border border-forest text-forest bg-transparent hover:bg-forest hover:text-white",
+  ghost: "bg-transparent px-0 py-2 text-inherit hover:text-terracotta",
 } as const;
 
 type Variant = keyof typeof variants;
@@ -97,10 +95,10 @@ export function TextLink({
   light?: boolean;
 }) {
   const classes = cn(
-    "group relative inline-flex min-h-[42px] items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold tracking-wide transition-all duration-200 active:scale-[0.98] sm:text-sm",
+    "group inline-flex min-h-[40px] items-center gap-2 border-b-[1.5px] pb-1 text-[0.875rem] font-medium tracking-[0.02em] transition-colors duration-200",
     light
-      ? "border-white/50 bg-white/15 text-white backdrop-blur-xs hover:bg-white hover:text-ink"
-      : "border-forest/30 bg-forest/10 text-forest hover:border-forest hover:bg-forest hover:text-white",
+      ? "border-moss/80 text-white hover:border-white hover:text-moss"
+      : "border-terracotta/70 text-forest hover:border-forest hover:text-terracotta",
     className,
   );
   const inner = (

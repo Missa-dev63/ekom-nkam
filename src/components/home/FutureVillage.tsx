@@ -23,7 +23,7 @@ const pillars = [
 
 export function FutureVillage() {
   return (
-    <section className="bg-gradient-to-b from-[#e8f6fd] to-[#d6eefc] py-[clamp(4rem,9vw,7.5rem)] text-ink">
+    <section className="border-t border-ink/10 bg-[#dce9f2] py-[clamp(4rem,9vw,7.5rem)] text-ink">
       <Container wide>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-10">
           <Reveal className="lg:col-span-7">
@@ -43,13 +43,9 @@ export function FutureVillage() {
           </Reveal>
         </div>
 
-        <div className="mt-12 grid gap-6 border-t border-forest/15 pt-10 sm:grid-cols-3 sm:gap-8">
+        <div className="mt-12 grid gap-10 border-t border-ink/15 pt-10 sm:grid-cols-3">
           {pillars.map((p, i) => (
-            <Reveal
-              key={p.title}
-              delay={0.08 * i}
-              className="rounded-xl border border-forest/15 bg-white/80 p-6 shadow-xs"
-            >
+            <Reveal key={p.title} delay={0.08 * i}>
               <h3 className="font-display text-2xl font-normal text-ink">{p.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{p.text}</p>
             </Reveal>
@@ -58,9 +54,9 @@ export function FutureVillage() {
 
         <Reveal
           delay={0.18}
-          className="mt-12 flex flex-col justify-between gap-6 border-t border-forest/15 pt-8 sm:flex-row sm:items-center"
+          className="mt-12 flex flex-col justify-between gap-6 border-t border-ink/15 pt-8 sm:flex-row sm:items-end"
         >
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap items-center gap-8">
             <TextLink href="/devenir-partenaire">
               Rejoindre / soutenir
             </TextLink>
