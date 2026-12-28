@@ -117,11 +117,12 @@ export function ContactForm({ light = false }: { light?: boolean }) {
         ) : null}
       </label>
       <input type="text" tabIndex={-1} autoComplete="off" className="hidden" {...register("website")} />
-      <div className="flex flex-wrap items-center gap-6 pt-3">
+      <div className="flex flex-col items-stretch gap-3 pt-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <Button
           type="submit"
           disabled={status === "loading"}
           variant={light ? "secondary" : "primary"}
+          className="w-full sm:w-auto"
           arrow
         >
           {status === "loading" ? "Envoi…" : "Envoyer ma demande"}
@@ -131,10 +132,10 @@ export function ContactForm({ light = false }: { light?: boolean }) {
           target="_blank"
           rel="noopener noreferrer"
           className={cn(
-            "border-b pb-0.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] transition",
+            "inline-flex min-h-[46px] items-center justify-center rounded-full border px-5 py-2.5 text-sm font-semibold tracking-wide transition active:scale-[0.98]",
             light
-              ? "border-cream/45 text-cream hover:border-cream"
-              : "border-forest/40 text-forest hover:border-terracotta hover:text-terracotta",
+              ? "border-white/50 bg-white/15 text-white hover:bg-white hover:text-ink"
+              : "border-forest/35 bg-forest/10 text-forest hover:bg-forest hover:text-white",
           )}
         >
           Écrire sur WhatsApp →

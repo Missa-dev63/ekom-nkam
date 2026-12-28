@@ -19,10 +19,10 @@ export function PageHero({
 }) {
   const reduce = useReducedMotion();
   const tones = {
-    forest: "bg-forest text-cream",
+    forest: "bg-gradient-to-b from-[#0ea5e9] to-[#0284c7] text-white",
     cream: "bg-cream text-forest",
     ink: "bg-ink text-cream",
-    earth: "bg-earth text-cream",
+    earth: "bg-earth text-white",
   };
 
   return (

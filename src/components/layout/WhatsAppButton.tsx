@@ -11,9 +11,10 @@ export function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label="Écrire sur WhatsApp à la conciergerie"
       title="Conciergerie WhatsApp"
-      className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full border border-cream/30 bg-forest/95 text-cream shadow-lg backdrop-blur-sm transition duration-300 hover:bg-terracotta focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-terracotta sm:bottom-5 sm:right-5 sm:rounded-none"
+      className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-forest px-4 py-3 text-xs font-semibold tracking-wide text-white shadow-lg ring-2 ring-white/70 transition duration-200 hover:bg-earth active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest sm:bottom-5 sm:right-5 sm:px-5 sm:text-sm"
     >
-      <MessageCircle className="h-5 w-5" aria-hidden />
+      <MessageCircle className="h-5 w-5 shrink-0" aria-hidden />
+      <span>WhatsApp</span>
     </a>
   );
 }

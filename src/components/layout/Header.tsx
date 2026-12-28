@@ -225,10 +225,10 @@ export function Header() {
             <Link
               href="/contact"
               className={cn(
-                "inline-flex items-center border px-3 py-1.5 text-[0.65rem] font-medium uppercase tracking-[0.16em] transition sm:border-0 sm:border-b sm:px-0 sm:py-0 sm:pb-0.5 sm:text-[0.6875rem] sm:tracking-[0.2em]",
+                "inline-flex min-h-[38px] items-center justify-center rounded-full px-4 py-1.5 text-xs font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] sm:px-5 sm:py-2",
                 solid
-                  ? "border-ink/35 text-ink hover:border-terracotta hover:text-terracotta"
-                  : "border-cream/55 text-cream hover:border-cream",
+                  ? "bg-forest text-white hover:bg-earth"
+                  : "bg-[#0ea5e9] text-white hover:bg-[#0284c7]",
               )}
             >
               Réserver

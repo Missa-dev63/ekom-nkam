@@ -3,14 +3,15 @@ import { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 const base =
-  "group relative inline-flex items-center justify-center gap-3 px-7 py-3.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] transition-colors duration-300 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-terracotta disabled:opacity-50";
+  "group relative inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-full px-6 py-3 text-sm font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest disabled:opacity-50";
 
 const variants = {
-  primary: "bg-forest text-cream hover:bg-terracotta",
+  primary: "bg-forest text-white hover:bg-earth hover:shadow-md",
   secondary:
-    "border border-cream/60 bg-transparent text-cream hover:border-cream hover:bg-cream hover:text-ink",
-  outline: "border border-forest/40 text-forest hover:border-forest hover:bg-forest hover:text-cream",
-  ghost: "bg-transparent px-0 py-2 text-inherit",
+    "border border-white/80 bg-white text-ink hover:bg-sand hover:border-white hover:shadow-md",
+  outline:
+    "border-2 border-forest bg-white/90 text-forest hover:bg-forest hover:text-white hover:shadow-md",
+  ghost: "bg-transparent px-2 py-2 shadow-none text-inherit hover:text-forest",
 } as const;
 
 type Variant = keyof typeof variants;
@@ -96,22 +97,16 @@ export function TextLink({
   light?: boolean;
 }) {
   const classes = cn(
-    "group relative inline-flex items-center gap-2.5 text-[0.6875rem] font-medium uppercase tracking-[0.2em]",
-    light ? "text-cream" : "text-ink",
+    "group relative inline-flex min-h-[42px] items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold tracking-wide transition-all duration-200 active:scale-[0.98] sm:text-sm",
+    light
+      ? "border-white/50 bg-white/15 text-white backdrop-blur-xs hover:bg-white hover:text-ink"
+      : "border-forest/30 bg-forest/10 text-forest hover:border-forest hover:bg-forest hover:text-white",
     className,
   );
   const inner = (
     <>
-      <span className="relative pb-1">
-        {children}
-        <span
-          className={cn(
-            "absolute bottom-0 left-0 h-px w-full origin-left scale-x-100 transition-transform duration-300 group-hover:scale-x-50",
-            light ? "bg-cream/50" : "bg-ink/35",
-          )}
-        />
-      </span>
-      <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+      <span>{children}</span>
+      <span aria-hidden className="transition-transform duration-200 group-hover:translate-x-1">
         →
       </span>
     </>

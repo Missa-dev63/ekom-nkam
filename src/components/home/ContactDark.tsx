@@ -10,27 +10,30 @@ export function ContactDark() {
   const site = getSiteConfig();
 
   return (
-    <section id="reserver" className="bg-forest py-[clamp(4rem,9vw,7.5rem)] text-cream">
-      <Container wide className="grid gap-12 lg:grid-cols-12">
+    <section
+      id="reserver"
+      className="bg-gradient-to-b from-[#dff2fc] to-[#cbe8f9] py-[clamp(4rem,9vw,7.5rem)] text-ink"
+    >
+      <Container wide className="grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="space-y-6 lg:col-span-5">
-          <SectionLabel light>Conciergerie locale</SectionLabel>
-          <h2 className="display-section">Contact et réservation</h2>
-          <p className="text-cream/90">
+          <SectionLabel>Conciergerie locale</SectionLabel>
+          <h2 className="display-section text-ink">Contact et réservation</h2>
+          <p className="text-muted">
             Indiquez date, groupe et expérience souhaitée. Réponse par e-mail ou WhatsApp.
           </p>
-          <div className="flex flex-col gap-3">
-            <TextLink href={whatsappLink()} external light>
+          <div className="flex flex-wrap gap-3">
+            <TextLink href={whatsappLink()} external>
               Écrire sur WhatsApp
             </TextLink>
-            <TextLink href={`tel:${site.phone}`} light>
+            <TextLink href={`tel:${site.phone}`}>
               Appeler
             </TextLink>
           </div>
-          <p className="text-sm text-cream/85">{site.address}</p>
+          <p className="text-sm text-muted">{site.address}</p>
           <GoogleMapEmbed src={site.mapsEmbedUrl} mapsLink={site.mapsLink} />
         </div>
-        <div className="lg:col-span-7">
-          <ContactForm light />
+        <div className="rounded-2xl border border-forest/15 bg-white/90 p-6 shadow-sm sm:p-8 lg:col-span-7">
+          <ContactForm />
         </div>
       </Container>
     </section>
