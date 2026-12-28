@@ -3,11 +3,20 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   compress: true,
   images: {
-    formats: ["image/webp"],
-    qualities: [75, 85],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1440],
-    imageSizes: [64, 128, 256, 384],
-    minimumCacheTTL: 31536000,
+    unoptimized: true,
+  },
+  async headers() {
+    return [
+      {
+        source: "/images/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+    ];
   },
   turbopack: {
     rules: {
