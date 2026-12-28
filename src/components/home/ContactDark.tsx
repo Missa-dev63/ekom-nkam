@@ -12,16 +12,16 @@ export function ContactDark() {
   return (
     <section
       id="reserver"
-      className="border-t border-ink/10 bg-[#dce9f2] py-[clamp(4rem,9vw,7.5rem)] text-ink"
+      className="bg-sand py-16 text-ink sm:py-24"
     >
-      <Container wide className="grid gap-12 lg:grid-cols-12">
+      <Container wide className="grid gap-8 lg:grid-cols-12 lg:gap-10">
         <div className="space-y-6 lg:col-span-5">
           <SectionLabel>Conciergerie locale</SectionLabel>
           <h2 className="display-section text-ink">Contact et réservation</h2>
           <p className="text-muted">
-            Indiquez date, groupe et expérience souhaitée. Réponse par e-mail ou WhatsApp.
+            Indiquez date, groupe et expérience souhaitée. Réponse rapide par e-mail ou WhatsApp.
           </p>
-          <div className="flex flex-wrap gap-6">
+          <div className="flex flex-wrap gap-3">
             <TextLink href={whatsappLink()} external>
               Écrire sur WhatsApp
             </TextLink>
@@ -30,9 +30,11 @@ export function ContactDark() {
             </TextLink>
           </div>
           <p className="text-sm text-muted">{site.address}</p>
-          <GoogleMapEmbed src={site.mapsEmbedUrl} mapsLink={site.mapsLink} />
+          <div className="overflow-hidden rounded-3xl border border-ink/8 bg-white shadow-xs">
+            <GoogleMapEmbed src={site.mapsEmbedUrl} mapsLink={site.mapsLink} />
+          </div>
         </div>
-        <div className="lg:col-span-7 lg:border-l lg:border-ink/12 lg:pl-12">
+        <div className="rounded-3xl border border-ink/8 bg-white p-6 shadow-[0_12px_40px_rgba(24,34,44,0.06)] sm:p-8 lg:col-span-7">
           <ContactForm />
         </div>
       </Container>

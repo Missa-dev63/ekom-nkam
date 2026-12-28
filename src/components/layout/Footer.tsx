@@ -9,7 +9,7 @@ export function Footer() {
   const { main, footer } = getNavigation();
 
   return (
-    <footer className="bg-ink text-cream">
+    <footer className="bg-ink pb-24 text-cream lg:pb-0">
       <Container wide className="grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <p className="font-display text-xl uppercase tracking-[0.16em] text-cream">Ekom-Nkam</p>

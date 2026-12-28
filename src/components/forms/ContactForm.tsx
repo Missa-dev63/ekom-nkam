@@ -51,12 +51,12 @@ export function ContactForm({ light = false }: { light?: boolean }) {
   }
 
   const field = cn(
-    "mt-1.5 w-full border-0 border-b bg-transparent px-0 py-2.5 text-base outline-none transition focus:border-terracotta",
+    "mt-1.5 w-full rounded-xl border px-4 py-3 text-base outline-none transition focus:ring-2 focus:ring-forest/20",
     light
-      ? "border-cream/70 text-cream placeholder:text-cream/70"
-      : "border-forest/40 text-ink placeholder:text-muted",
+      ? "border-white/30 bg-white/10 text-white placeholder:text-white/70 focus:border-white"
+      : "border-ink/12 bg-sand/55 text-ink placeholder:text-muted-soft focus:border-forest focus:bg-white",
   );
-  const label = cn("label-caps block", light ? "text-cream" : "text-forest");
+  const label = cn("block text-xs font-semibold tracking-wide", light ? "text-white" : "text-ink");
   const errorClass = cn(
     "mt-1.5 block text-xs font-medium normal-case tracking-normal",
     light ? "text-amber-300" : "text-terracotta",
@@ -132,10 +132,10 @@ export function ContactForm({ light = false }: { light?: boolean }) {
           target="_blank"
           rel="noopener noreferrer"
           className={cn(
-            "inline-flex min-h-[46px] items-center justify-center rounded-[3px] border px-5 py-3 text-[0.8125rem] font-medium tracking-[0.06em] transition-colors duration-200",
+            "inline-flex min-h-[48px] items-center justify-center rounded-full border px-5 py-3 text-sm font-semibold tracking-tight transition-all duration-200 active:scale-[0.98]",
             light
-              ? "border-white/50 text-white hover:bg-white hover:text-ink"
-              : "border-forest/45 text-forest hover:bg-forest hover:text-white",
+              ? "border-white/40 bg-white/15 text-white hover:bg-white hover:text-ink"
+              : "border-forest/25 bg-sand text-forest hover:bg-forest hover:text-white",
           )}
         >
           Écrire sur WhatsApp →

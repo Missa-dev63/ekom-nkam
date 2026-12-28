@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { createMetadata } from "@/lib/seo";
 import { getSiteConfig } from "@/lib/site";
@@ -13,7 +14,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#dce9f2",
+  themeColor: "#fcfbf9",
 };
 
 export const metadata: Metadata = createMetadata({
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <Footer />
           <WhatsAppButton />
+          <MobileBottomNav />
         </SmoothScroll>
       </body>
     </html>

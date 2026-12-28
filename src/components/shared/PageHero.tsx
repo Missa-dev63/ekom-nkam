@@ -19,7 +19,7 @@ export function PageHero({
 }) {
   const reduce = useReducedMotion();
   const tones = {
-    forest: "border-b border-ink/10 bg-[#dce9f2] text-ink",
+    forest: "border-b border-ink/8 bg-sand text-ink",
     cream: "bg-cream text-ink",
     ink: "bg-ink text-cream",
     earth: "bg-earth text-white",

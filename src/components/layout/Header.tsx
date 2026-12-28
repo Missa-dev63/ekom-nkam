@@ -202,33 +202,34 @@ export function Header() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-300",
           solid
-            ? "h-16 border-b border-ink/10 bg-cream text-ink shadow-xs"
-            : "h-16 bg-gradient-to-b from-ink/70 via-ink/30 to-transparent text-cream lg:h-20",
+            ? "h-16 border-b border-ink/8 bg-white/85 text-ink shadow-[0_1px_12px_rgba(24,34,44,0.05)] backdrop-blur-xl"
+            : "h-16 bg-gradient-to-b from-ink/55 via-ink/20 to-transparent text-white lg:h-20",
         )}
       >
         <Container wide className="flex h-full items-center justify-between gap-3">
           <Link
             href="/"
             className={cn(
-              "font-display text-lg tracking-[0.14em] uppercase transition-colors sm:text-xl",
-              solid ? "text-ink" : "text-cream",
+              "inline-flex items-center gap-2 font-display text-xl font-medium tracking-[0.08em] uppercase transition-colors",
+              solid ? "text-ink" : "text-white",
             )}
           >
+            <span className="h-2 w-2 rounded-full bg-forest" aria-hidden />
             Ekom-Nkam
           </Link>
-          <nav className="hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
+          <nav className="hidden items-center gap-7 lg:flex" aria-label="Navigation principale">
             {nav.map((item) => (
               <NavDropdown key={item.href} item={item} solid={solid} />
             ))}
           </nav>
-          <div className="flex items-center gap-2.5 sm:gap-4">
+          <div className="flex items-center gap-2 sm:gap-3">
             <Link
               href="/contact"
               className={cn(
-                "inline-flex min-h-[38px] items-center justify-center rounded-[3px] px-4 py-2 text-xs font-medium tracking-[0.08em] transition-colors duration-200 sm:px-5",
+                "inline-flex min-h-[38px] items-center justify-center rounded-full px-4 py-2 text-xs font-semibold tracking-tight transition-all duration-200 active:scale-95 sm:px-5",
                 solid
-                  ? "bg-forest text-white hover:bg-terracotta"
-                  : "bg-white text-ink hover:bg-[#dce9f2]",
+                  ? "bg-forest text-white shadow-[0_4px_14px_rgba(30,120,180,0.28)] hover:bg-terracotta"
+                  : "bg-white/95 text-ink shadow-md hover:bg-white",
               )}
             >
               Réserver
@@ -236,8 +237,10 @@ export function Header() {
             <button
               type="button"
               className={cn(
-                "-mr-2 inline-flex h-11 w-11 items-center justify-center lg:hidden",
-                solid ? "text-ink" : "text-cream",
+                "-mr-1 inline-flex h-10 w-10 items-center justify-center rounded-full transition lg:hidden",
+                solid
+                  ? "bg-sand text-ink hover:bg-moss/60"
+                  : "bg-white/15 text-white backdrop-blur-md hover:bg-white/25",
               )}
               aria-label="Ouvrir le menu"
               aria-expanded={open}

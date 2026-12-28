@@ -11,9 +11,9 @@ import { ParallaxMedia } from "@/components/ui/ParallaxMedia";
 export function CultureMagazine() {
   return (
     <section className="bg-cream py-[clamp(4rem,9vw,7.5rem)]">
-      <Container wide className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+      <Container wide className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
         <Reveal
-          className="relative aspect-[4/3] max-h-[580px] w-full overflow-hidden lg:col-span-6 lg:aspect-[5/6]"
+          className="relative aspect-[4/3] max-h-[540px] w-full overflow-hidden rounded-3xl shadow-[0_14px_40px_rgba(24,34,44,0.09)] lg:col-span-6 lg:aspect-[5/6]"
           variant="clip"
         >
           <ParallaxMedia speed={0.09} scaleFrom={1.12} scaleTo={1.02}>
@@ -31,7 +31,7 @@ export function CultureMagazine() {
           <TextReveal
             as="h2"
             text="Eti mi EKOM ngô — le Nkam qui étonne"
-            className="display-section text-forest"
+            className="display-section text-ink"
             delay={0.05}
           />
           <p className="mt-5 text-base leading-relaxed text-muted">
@@ -42,8 +42,8 @@ export function CultureMagazine() {
             Ngono, Mbelè, artisanat, Ngondo — un territoire culturel à aborder avec des médiateurs
             locaux, jamais comme un spectacle.
           </p>
-          <div className="mt-8 flex flex-wrap gap-6">
-            <TextLink href="/decouvrir/histoire">Lire la légende du nom</TextLink>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <TextLink href="/decouvrir/histoire">Lire la légende</TextLink>
             <TextLink href="/decouvrir/peuples-et-culture">Découvrir la culture</TextLink>
           </div>
         </Reveal>
