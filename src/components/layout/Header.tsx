@@ -227,7 +227,7 @@ export function Header() {
               className={cn(
                 "inline-flex min-h-[38px] items-center justify-center rounded-full px-4 py-2 text-xs font-semibold tracking-tight transition-all duration-200 active:scale-95 sm:px-5",
                 solid
-                  ? "bg-forest text-white shadow-[0_4px_14px_rgba(30,120,180,0.28)] hover:bg-terracotta"
+                  ? "bg-forest text-white shadow-[0_4px_14px_rgba(255,56,92,0.28)] hover:bg-terracotta"
                   : "bg-white/95 text-ink shadow-md hover:bg-white",
               )}
             >

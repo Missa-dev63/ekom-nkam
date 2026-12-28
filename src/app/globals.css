@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --forest: #1e78b4;
-  --moss: #cde8f8;
-  --earth: #c27849;
-  --sand: #eef6fb;
-  --cream: #fcfbf9;
-  --ink: #18222c;
-  --terracotta: #145d8f;
-  --river: #58a6d8;
-  --muted: #52606d;
-  --muted-soft: #7b8a97;
+  --forest: #ff385c;
+  --moss: #ffe4e9;
+  --earth: #008489;
+  --sand: #f7f7f7;
+  --cream: #ffffff;
+  --ink: #222222;
+  --terracotta: #e00b41;
+  --river: #008489;
+  --muted: #6a6a6a;
+  --muted-soft: #8c8c8c;
 }
 
 @theme inline {

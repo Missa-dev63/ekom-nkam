@@ -114,7 +114,7 @@ export function HeroCinematic({
             >
               <Link
                 href={primaryCta.href}
-                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full bg-forest px-7 py-3.5 text-center text-sm font-semibold tracking-tight text-white shadow-[0_8px_24px_rgba(30,120,180,0.4)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-terracotta active:scale-[0.98]"
+                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full bg-forest px-7 py-3.5 text-center text-sm font-semibold tracking-tight text-white shadow-[0_8px_24px_rgba(255,56,92,0.4)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-terracotta active:scale-[0.98]"
               >
                 {primaryCta.label} →
               </Link>

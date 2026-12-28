@@ -38,7 +38,7 @@ export function MobileBottomNav() {
                 item.highlight
                   ? active
                     ? "bg-terracotta text-white shadow-sm"
-                    : "bg-forest text-white shadow-[0_4px_12px_rgba(30,120,180,0.3)]"
+                    : "bg-forest text-white shadow-[0_4px_12px_rgba(255,56,92,0.3)]"
                   : active
                     ? "bg-sand text-forest"
                     : "text-muted hover:text-ink",

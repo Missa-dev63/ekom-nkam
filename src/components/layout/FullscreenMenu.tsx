@@ -36,8 +36,8 @@ function MobileSection({
         href={item.href}
         onClick={onClose}
         className={cn(
-          "block border-b border-cream/15 py-4 font-display text-2xl transition hover:text-moss",
-          isActive(pathname, item.href) && "text-moss",
+          "block border-b border-ink/10 py-4 font-display text-2xl transition hover:text-forest",
+          isActive(pathname, item.href) && "text-forest",
         )}
       >
         {item.label}
@@ -46,21 +46,21 @@ function MobileSection({
   }
 
   return (
-    <div className="border-b border-cream/15">
+    <div className="border-b border-ink/10">
       <div className="flex items-center gap-2 py-3">
         <Link
           href={item.href}
           onClick={onClose}
           className={cn(
-            "flex-1 font-display text-2xl transition hover:text-moss",
-            isActive(pathname, item.href) && "text-moss",
+            "flex-1 font-display text-2xl transition hover:text-forest",
+            isActive(pathname, item.href) && "text-forest",
           )}
         >
           {item.label}
         </Link>
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center text-cream/85 transition hover:text-moss"
+          className="inline-flex h-11 w-11 items-center justify-center text-muted transition hover:text-forest"
           aria-expanded={expanded}
           aria-label={expanded ? `Replier ${item.label}` : `Déplier ${item.label}`}
           onClick={() => setExpanded((value) => !value)}
@@ -83,8 +83,8 @@ function MobileSection({
                   href={child.href}
                   onClick={onClose}
                   className={cn(
-                    "block py-2.5 pl-1 text-base text-cream/90 transition hover:text-moss",
-                    isActive(pathname, child.href) && "font-semibold text-moss",
+                    "block py-2.5 pl-1 text-base text-muted transition hover:text-forest",
+                    isActive(pathname, child.href) && "font-semibold text-forest",
                   )}
                 >
                   {child.label}
@@ -135,22 +135,22 @@ export function FullscreenMenu({
           role="dialog"
           aria-modal="true"
           aria-label="Menu de navigation"
-          className="fixed inset-0 z-[60] flex h-[100dvh] flex-col bg-forest text-cream lg:hidden"
+          className="fixed inset-0 z-[60] flex h-[100dvh] flex-col bg-white text-ink lg:hidden"
           initial={{ x: "100%" }}
           animate={{ x: 0 }}
           exit={{ x: "100%" }}
           transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="flex items-center justify-between border-b border-cream/15 px-5 py-4">
+          <div className="flex items-center justify-between border-b border-ink/10 px-5 py-4">
             <div>
-              <p className="label-caps text-moss">Menu</p>
-              <p className="mt-1 text-sm text-cream/85">Choisissez une étape du voyage</p>
+              <p className="label-caps text-forest">Menu</p>
+              <p className="mt-1 text-sm text-muted">Choisissez une étape du voyage</p>
             </div>
             <button
               type="button"
               onClick={onClose}
               aria-label="Fermer le menu"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full text-cream transition hover:bg-cream/10"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink transition hover:bg-sand"
             >
               <X className="h-6 w-6" />
             </button>
@@ -168,8 +168,8 @@ export function FullscreenMenu({
                 href="/"
                 onClick={onClose}
                 className={cn(
-                  "mb-1 block border-b border-cream/15 py-4 font-display text-2xl transition hover:text-moss",
-                  pathname === "/" && "text-moss",
+                  "mb-1 block border-b border-ink/10 py-4 font-display text-2xl transition hover:text-forest",
+                  pathname === "/" && "text-forest",
                 )}
               >
                 Accueil

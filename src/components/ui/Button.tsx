@@ -7,11 +7,11 @@ const base =
 
 const variants = {
   primary:
-    "bg-forest text-white shadow-[0_6px_20px_rgba(30,120,180,0.28)] hover:bg-terracotta hover:shadow-[0_8px_24px_rgba(20,93,143,0.34)]",
+    "bg-forest text-white shadow-[0_6px_20px_rgba(255,56,92,0.28)] hover:bg-terracotta hover:shadow-[0_8px_24px_rgba(224,11,65,0.34)]",
   secondary:
-    "bg-white text-ink shadow-[0_6px_20px_rgba(24,34,44,0.12)] hover:bg-sand",
+    "bg-white text-ink shadow-[0_6px_20px_rgba(34,34,34,0.12)] hover:bg-sand",
   outline:
-    "border border-ink/15 bg-white text-ink shadow-xs hover:border-forest hover:text-forest",
+    "border border-ink/15 bg-white text-ink shadow-xs hover:border-ink hover:bg-sand",
   ghost: "bg-transparent px-2 py-2 shadow-none text-inherit hover:text-forest",
 } as const;
 
@@ -101,7 +101,7 @@ export function TextLink({
     "group inline-flex min-h-[42px] items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-200 active:scale-[0.98]",
     light
       ? "border-white/30 bg-white/15 text-white backdrop-blur-md hover:bg-white hover:text-ink"
-      : "border-forest/20 bg-sand text-forest hover:border-forest hover:bg-forest hover:text-white",
+      : "border-ink/15 bg-white text-ink shadow-xs hover:border-forest hover:bg-forest hover:text-white",
     className,
   );
   const inner = (
