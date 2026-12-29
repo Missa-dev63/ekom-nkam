@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { ButtonLink, TextLink } from "@/components/ui/Button";
+import { SmoothImage } from "@/components/ui/SmoothImage";
 
 export function Season2027Highlight() {
   return (
@@ -9,7 +9,7 @@ export function Season2027Highlight() {
       <Container wide>
         <div className="grid items-center gap-6 overflow-hidden rounded-3xl border border-ink/8 bg-sand p-5 sm:p-8 lg:grid-cols-12 lg:gap-10">
           <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-white lg:col-span-5">
-            <Image
+            <SmoothImage
               src="/images/culture/sawa/danse-ngondo-6.jpg"
               alt="Célébration culturelle lors du lancement de la saison touristique 2027 à Ekom-Nkam"
               fill

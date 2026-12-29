@@ -1,10 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/ui/Container";
+import { SmoothImage } from "@/components/ui/SmoothImage";
+import { cn } from "@/lib/cn";
 
 const CHAPTERS = [
   {
@@ -47,7 +48,9 @@ const CHAPTERS = [
 export function HorizontalShowcase() {
   const reduce = useReducedMotion();
   const [isDesktop, setIsDesktop] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
+  const scrollerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start start", "end end"],
@@ -60,6 +63,25 @@ export function HorizontalShowcase() {
     mq.addEventListener("change", update);
     return () => mq.removeEventListener("change", update);
   }, []);
+
+  const handleMobileScroll = () => {
+    const el = scrollerRef.current;
+    if (!el || isDesktop) return;
+    const maxScroll = el.scrollWidth - el.clientWidth;
+    if (maxScroll <= 0) return;
+    const ratio = el.scrollLeft / maxScroll;
+    const nextIdx = Math.round(ratio * (CHAPTERS.length - 1));
+    setActiveIndex(Math.min(CHAPTERS.length - 1, Math.max(0, nextIdx)));
+  };
+
+  const scrollToCard = (index: number) => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    const maxScroll = el.scrollWidth - el.clientWidth;
+    const target = (maxScroll / Math.max(1, CHAPTERS.length - 1)) * index;
+    el.scrollTo({ left: target, behavior: "smooth" });
+    setActiveIndex(index);
+  };
 
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-64%"]);
 
@@ -77,7 +99,11 @@ export function HorizontalShowcase() {
           </div>
         </Container>
 
-        <div className="no-scrollbar snap-x snap-mandatory scroll-pl-5 overflow-x-auto px-5 pb-4 lg:snap-none lg:overflow-visible lg:px-10 lg:pb-0">
+        <div
+          ref={scrollerRef}
+          onScroll={handleMobileScroll}
+          className="no-scrollbar snap-x snap-mandatory scroll-pl-5 overflow-x-auto px-5 pb-4 lg:snap-none lg:overflow-visible lg:px-10 lg:pb-0"
+        >
           <motion.div
             style={!reduce && isDesktop ? { x } : undefined}
             className="flex w-max gap-4 sm:gap-6 lg:gap-8 will-change-transform"
@@ -86,10 +112,10 @@ export function HorizontalShowcase() {
               <Link
                 key={item.title}
                 href={item.href}
-                className="group relative block w-[82vw] shrink-0 snap-start overflow-hidden rounded-3xl bg-white shadow-[0_12px_32px_rgba(24,34,44,0.09)] transition-transform duration-300 hover:-translate-y-1 sm:w-[56vw] lg:w-[36vw] xl:w-[32vw]"
+                className="group relative block w-[82vw] shrink-0 snap-start overflow-hidden rounded-3xl bg-white shadow-[0_12px_32px_rgba(24,34,44,0.09)] transition-all duration-300 hover:-translate-y-1 active:scale-[0.98] sm:w-[56vw] lg:w-[36vw] xl:w-[32vw]"
               >
                 <div className="relative aspect-[4/5] w-full overflow-hidden sm:aspect-[4/3] lg:aspect-[16/11]">
-                  <Image
+                  <SmoothImage
                     src={item.src}
                     alt={item.title}
                     fill
@@ -123,6 +149,35 @@ export function HorizontalShowcase() {
               </Link>
             ))}
           </motion.div>
+        </div>
+
+        {/* Repères de pagination synchronisés sur mobile */}
+        <div
+          className="mt-4 flex items-center justify-center gap-1.5 lg:hidden"
+          role="tablist"
+          aria-label="Position dans le carrousel"
+        >
+          {CHAPTERS.map((item, idx) => {
+            const active = idx === activeIndex;
+            return (
+              <button
+                key={item.title}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                aria-label={`Afficher ${item.title}`}
+                onClick={() => scrollToCard(idx)}
+                className="inline-flex items-center justify-center py-2"
+              >
+                <span
+                  className={cn(
+                    "block h-1.5 rounded-full transition-all duration-300",
+                    active ? "w-6 bg-forest" : "w-1.5 bg-ink/20",
+                  )}
+                />
+              </button>
+            );
+          })}
         </div>
       </div>
     </section>

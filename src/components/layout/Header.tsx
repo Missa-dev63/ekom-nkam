@@ -10,6 +10,8 @@ import type { NavItem } from "@/types";
 import { Container } from "@/components/ui/Container";
 import { FullscreenMenu } from "./FullscreenMenu";
 import { translateLabel, useLanguage } from "@/components/providers/LanguageContext";
+import { useToast } from "@/components/providers/ToastContext";
+import { useBookingSheet } from "@/components/providers/BookingSheetContext";
 import { cn } from "@/lib/cn";
 import { easeOutExpo } from "@/lib/motion";
 
@@ -178,7 +180,9 @@ function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
 
 export function Header() {
   const pathname = usePathname();
-  const { locale, toggleLocale } = useLanguage();
+  const { locale, setLocale } = useLanguage();
+  const { showToast } = useToast();
+  const { openBooking } = useBookingSheet();
   const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
   const open = menuOpenPath === pathname;
   const setOpen = (next: boolean) => setMenuOpenPath(next ? pathname : null);
@@ -226,21 +230,50 @@ export function Header() {
             ))}
           </nav>
           <div className="flex items-center gap-2 sm:gap-3">
-            <button
-              type="button"
-              onClick={toggleLocale}
-              aria-label={locale === "fr" ? "Switch to English" : "Passer en français"}
+            <div
+              role="group"
+              aria-label="Langue"
               className={cn(
-                "inline-flex min-h-[38px] items-center justify-center rounded-full border px-3 text-xs font-semibold tracking-wider transition-all duration-200 active:scale-95",
-                solid
-                  ? "border-ink/15 bg-sand text-ink hover:border-forest hover:text-forest"
-                  : "border-white/35 bg-white/15 text-white backdrop-blur-md hover:bg-white hover:text-ink",
+                "relative inline-flex items-center rounded-full p-0.5 text-[0.6875rem] font-semibold",
+                solid ? "bg-sand" : "bg-white/15 backdrop-blur-md",
               )}
             >
-              {locale === "fr" ? "EN" : "FR"}
-            </button>
-            <Link
-              href="/contact"
+              {(["fr", "en"] as const).map((lang) => {
+                const active = locale === lang;
+                return (
+                  <button
+                    key={lang}
+                    type="button"
+                    onClick={() => {
+                      if (locale !== lang) {
+                        setLocale(lang);
+                        showToast(lang === "en" ? "Language: English" : "Langue : Français");
+                      }
+                    }}
+                    className={cn(
+                      "relative z-10 rounded-full px-2.5 py-1 uppercase transition-colors",
+                      active
+                        ? "text-ink"
+                        : solid
+                          ? "text-muted hover:text-ink"
+                          : "text-white/80 hover:text-white",
+                    )}
+                  >
+                    {active ? (
+                      <motion.span
+                        layoutId="header-lang-pill"
+                        transition={{ type: "spring", stiffness: 500, damping: 34 }}
+                        className="absolute inset-0 -z-10 rounded-full bg-white shadow-xs"
+                      />
+                    ) : null}
+                    {lang}
+                  </button>
+                );
+              })}
+            </div>
+            <button
+              type="button"
+              onClick={() => openBooking()}
               className={cn(
                 "inline-flex min-h-[38px] items-center justify-center rounded-full px-4 py-2 text-xs font-semibold tracking-tight transition-all duration-200 active:scale-95 sm:px-5",
                 solid
@@ -249,7 +282,7 @@ export function Header() {
               )}
             >
               {translateLabel("Réserver", locale)}
-            </Link>
+            </button>
             <button
               type="button"
               className={cn(

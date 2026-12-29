@@ -4,6 +4,8 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
 import { LanguageProvider } from "@/components/providers/LanguageContext";
+import { ToastProvider } from "@/components/providers/ToastContext";
+import { BookingSheetProvider } from "@/components/providers/BookingSheetContext";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { createMetadata } from "@/lib/seo";
 import { getSiteConfig } from "@/lib/site";
@@ -39,21 +41,25 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="flex min-h-full flex-col antialiased">
         <LanguageProvider>
-          <SmoothScroll>
-            <a
-              href="#contenu-principal"
-              className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-terracotta focus:px-4 focus:py-2 focus:text-white"
-            >
-              Aller au contenu
-            </a>
-            <Header />
-            <main id="contenu-principal" className="flex-1">
-              {children}
-            </main>
-            <Footer />
-            <WhatsAppButton />
-            <MobileBottomNav />
-          </SmoothScroll>
+          <ToastProvider>
+            <BookingSheetProvider>
+              <SmoothScroll>
+                <a
+                  href="#contenu-principal"
+                  className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-terracotta focus:px-4 focus:py-2 focus:text-white"
+                >
+                  Aller au contenu
+                </a>
+                <Header />
+                <main id="contenu-principal" className="flex-1">
+                  {children}
+                </main>
+                <Footer />
+                <WhatsAppButton />
+                <MobileBottomNav />
+              </SmoothScroll>
+            </BookingSheetProvider>
+          </ToastProvider>
         </LanguageProvider>
       </body>
     </html>

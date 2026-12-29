@@ -3,6 +3,7 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { TextLink } from "@/components/ui/Button";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { GoogleMapEmbed } from "@/components/maps/GoogleMapEmbed";
+import { CopyPhoneButton } from "@/components/home/CopyPhoneButton";
 import { getSiteConfig } from "@/lib/site";
 import { whatsappLink } from "@/lib/whatsapp";
 
@@ -28,6 +29,7 @@ export function ContactDark() {
             <TextLink href={`tel:${site.phone}`}>
               Appeler
             </TextLink>
+            <CopyPhoneButton phone={site.phone} />
           </div>
           <p className="text-sm text-muted">{site.address}</p>
           <div className="overflow-hidden rounded-3xl border border-ink/8 bg-white shadow-xs">
