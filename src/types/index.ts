@@ -62,6 +62,8 @@ export type MarkdownDoc = {
   title: string;
   description: string;
   date?: string;
+  image?: string;
+  gallery?: { src: string; alt: string }[];
   content: string;
 };
 

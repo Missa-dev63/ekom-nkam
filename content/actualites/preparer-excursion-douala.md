@@ -4,6 +4,7 @@ title: "Préparer son excursion depuis Douala"
 description: "Trajet, véhicule, durée de visite et équipements pour découvrir les chutes d’Ekom-Nkam depuis Douala."
 
 date: "2026-10-27"
+image: "/images/lieux/piste-approche.jpg"
 
 ---
 

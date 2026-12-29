@@ -27,6 +27,12 @@ function readMarkdownFile(relativePath: string, slug: string): MarkdownDoc {
     title: String(data.title || slug),
     description: String(data.description || ""),
     date: data.date ? String(data.date) : undefined,
+    image: data.image ? String(data.image) : undefined,
+    gallery: Array.isArray(data.gallery)
+      ? data.gallery
+          .filter((item): item is { src: string; alt?: string } => Boolean(item && item.src))
+          .map((item) => ({ src: String(item.src), alt: String(item.alt || "") }))
+      : undefined,
     content: content.trim(),
   };
 }

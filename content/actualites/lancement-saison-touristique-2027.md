@@ -2,6 +2,16 @@
 title: "Ekom-Nkam a accueilli le lancement de la saison touristique 2027"
 description: "Les 9 et 10 décembre 2026, le site des Chutes d’Ekom-Nkam a accueilli l’ouverture officielle de la saison touristique 2027 des aires culturelles Sawa et Grassfields."
 date: "2026-12-10"
+image: "/images/culture/sawa/danse-ngondo-6.jpg"
+gallery:
+  - src: "/images/chutes/melong/melong-03.jpg"
+    alt: "Site écotouristique des Chutes d’Ekom-Nkam, au cœur de la cérémonie d’ouverture"
+  - src: "/images/culture/sawa/danseuses-trad-2.jpg"
+    alt: "Danses patrimoniales des aires culturelles Sawa et Grassfields"
+  - src: "/images/gastronomie/koki-hd-1.jpg"
+    alt: "Stands de gastronomie et spécialités locales du Moungo"
+  - src: "/images/hero/mairie-bare-bakem.jpg"
+    alt: "Commune de Baré-Bakem, mobilisée pour l’accueil et l’organisation"
 ---
 
 Les **9 et 10 décembre 2026**, le site écotouristique des Chutes d’Ekom-Nkam, dans l’arrondissement de Baré-Bakem (département du Moungo, région du Littoral), a vécu deux journées d’exception. Le jeudi 10 décembre 2026, la communauté locale a accueilli l’ouverture officielle de la **saison touristique 2027 des aires culturelles Sawa et Grassfields**, organisée autour du thème **« Au cœur de la nature, la rencontre des cultures »**.

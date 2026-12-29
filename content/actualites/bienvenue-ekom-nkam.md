@@ -4,6 +4,7 @@ title: "Bienvenue sur la plateforme Ekom-Nkam"
 description: "Lancement du site de promotion touristique des chutes d’Ekom-Nkam et de la destination Moungo."
 
 date: "2026-10-27"
+image: "/images/hero/hero-drone.jpg"
 
 ---
 
