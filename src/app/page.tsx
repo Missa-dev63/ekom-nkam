@@ -1,4 +1,5 @@
 import { HeroCinematic } from "@/components/home/HeroCinematic";
+import { QuickAccessStrip } from "@/components/home/QuickAccessStrip";
 import { Season2027Highlight } from "@/components/home/Season2027Highlight";
 import { HistoryOriginsSection } from "@/components/home/HistoryOriginsSection";
 import { HorizontalShowcase } from "@/components/home/HorizontalShowcase";
@@ -9,6 +10,7 @@ import { StaysEditorial } from "@/components/home/StaysEditorial";
 import { FutureVillage } from "@/components/home/FutureVillage";
 import { TestimonialsSlider } from "@/components/home/TestimonialsSlider";
 import { ContactDark } from "@/components/home/ContactDark";
+import { PartnersTrustStrip } from "@/components/home/PartnersTrustStrip";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getHomeContent } from "@/lib/content";
 import { getSiteConfig, getSiteUrl } from "@/lib/site";
@@ -43,6 +45,7 @@ export default function HomePage() {
         }}
       />
       <HeroCinematic {...home.hero} />
+      <QuickAccessStrip />
       <Season2027Highlight />
       <HistoryOriginsSection />
       <HorizontalShowcase />
@@ -53,6 +56,7 @@ export default function HomePage() {
       <FutureVillage />
       <TestimonialsSlider items={home.testimonials} />
       <ContactDark />
+      <PartnersTrustStrip />
     </>
   );
 }

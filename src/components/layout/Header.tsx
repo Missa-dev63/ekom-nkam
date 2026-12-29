@@ -9,6 +9,7 @@ import navigation from "../../../content/navigation.json";
 import type { NavItem } from "@/types";
 import { Container } from "@/components/ui/Container";
 import { FullscreenMenu } from "./FullscreenMenu";
+import { translateLabel, useLanguage } from "@/components/providers/LanguageContext";
 import { cn } from "@/lib/cn";
 import { easeOutExpo } from "@/lib/motion";
 
@@ -23,6 +24,8 @@ function isActive(pathname: string, href: string, children?: NavItem[]) {
 
 function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
   const pathname = usePathname();
+  const { locale } = useLanguage();
+  const displayLabel = translateLabel(item.label, locale);
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [pinnedByClick, setPinnedByClick] = useState(false);
   const open = openPath === pathname;
@@ -76,7 +79,7 @@ function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
   if (!hasChildren) {
     return (
       <Link href={item.href} className={triggerClass}>
-        {item.label}
+        {displayLabel}
       </Link>
     );
   }
@@ -112,7 +115,7 @@ function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
           }
         }}
       >
-        {item.label}
+        {displayLabel}
         <ChevronDown
           className={cn("h-3 w-3 opacity-60 transition-transform duration-200", open && "rotate-180")}
           aria-hidden
@@ -175,6 +178,7 @@ function NavDropdown({ item, solid }: { item: NavItem; solid: boolean }) {
 
 export function Header() {
   const pathname = usePathname();
+  const { locale, toggleLocale } = useLanguage();
   const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
   const open = menuOpenPath === pathname;
   const setOpen = (next: boolean) => setMenuOpenPath(next ? pathname : null);
@@ -222,6 +226,19 @@ export function Header() {
             ))}
           </nav>
           <div className="flex items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={toggleLocale}
+              aria-label={locale === "fr" ? "Switch to English" : "Passer en français"}
+              className={cn(
+                "inline-flex min-h-[38px] items-center justify-center rounded-full border px-3 text-xs font-semibold tracking-wider transition-all duration-200 active:scale-95",
+                solid
+                  ? "border-ink/15 bg-sand text-ink hover:border-forest hover:text-forest"
+                  : "border-white/35 bg-white/15 text-white backdrop-blur-md hover:bg-white hover:text-ink",
+              )}
+            >
+              {locale === "fr" ? "EN" : "FR"}
+            </button>
             <Link
               href="/contact"
               className={cn(
@@ -231,7 +248,7 @@ export function Header() {
                   : "bg-white/95 text-ink shadow-md hover:bg-white",
               )}
             >
-              Réserver
+              {translateLabel("Réserver", locale)}
             </Link>
             <button
               type="button"

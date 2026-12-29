@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BedDouble, CalendarCheck, Compass, Home, Waves } from "lucide-react";
+import { translateLabel, useLanguage } from "@/components/providers/LanguageContext";
 import { cn } from "@/lib/cn";
 
 const ITEMS = [
@@ -15,6 +16,7 @@ const ITEMS = [
 
 export function MobileBottomNav() {
   const pathname = usePathname();
+  const { locale } = useLanguage();
 
   return (
     <nav
@@ -45,7 +47,7 @@ export function MobileBottomNav() {
               )}
             >
               <Icon className="h-[18px] w-[18px]" strokeWidth={active || item.highlight ? 2.2 : 1.8} aria-hidden />
-              <span className="truncate">{item.label}</span>
+              <span className="truncate">{translateLabel(item.label, locale)}</span>
             </Link>
           );
         })}

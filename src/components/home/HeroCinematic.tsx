@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/ui/Container";
+import { useLanguage } from "@/components/providers/LanguageContext";
 import { easeOutExpo } from "@/lib/motion";
 
 const HERO_IMAGE = "/images/hero/hero-drone.jpg";
@@ -24,6 +25,7 @@ export function HeroCinematic({
   secondaryCta: { label: string; href: string };
 }) {
   const reduce = useReducedMotion();
+  const { locale } = useLanguage();
   const [isDesktop, setIsDesktop] = useState(false);
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -84,7 +86,7 @@ export function HeroCinematic({
       >
         <Container wide className="pb-12 pt-24 sm:pb-16 sm:pt-28">
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-white/80">
-            Littoral, Cameroun
+            {locale === "fr" ? "Littoral, Cameroun" : "Littoral Region, Cameroon"}
           </p>
 
           <motion.h1
@@ -103,7 +105,9 @@ export function HeroCinematic({
               transition={{ duration: 1, delay: 0.18, ease: easeOutExpo }}
               className="max-w-lg font-display text-lg italic leading-snug text-white/90 sm:text-2xl"
             >
-              {subtitle}
+              {locale === "fr"
+                ? subtitle
+                : "Twin 80-meter waterfalls, Sawa heritage and lush tropical forest in the Moungo."}
             </motion.p>
 
             <motion.div
@@ -116,13 +120,13 @@ export function HeroCinematic({
                 href={primaryCta.href}
                 className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full bg-forest px-7 py-3.5 text-center text-sm font-semibold tracking-tight text-white shadow-[0_8px_24px_rgba(255,56,92,0.4)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-terracotta active:scale-[0.98]"
               >
-                {primaryCta.label} →
+                {locale === "fr" ? primaryCta.label : "Explore the waterfalls"} →
               </Link>
               <Link
                 href={secondaryCta.href}
                 className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-white/40 bg-white/15 px-6 py-3.5 text-center text-sm font-semibold tracking-tight text-white backdrop-blur-md transition-all duration-200 hover:bg-white hover:text-ink active:scale-[0.98]"
               >
-                {secondaryCta.label}
+                {locale === "fr" ? secondaryCta.label : "Book a guided visit"}
               </Link>
             </motion.div>
           </div>
