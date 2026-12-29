@@ -9,7 +9,7 @@ import { TextReveal } from "@/components/ui/TextReveal";
 const pillars = [
   {
     title: "De site à village touristique",
-    text: "Révélé au monde dans les années 1980 par le tournage de Greystoke (Tarzan) avec Christophe Lambert, Ekom-Nkam s’ouvre à l’international et participe aux Journées mondiales du tourisme.",
+    text: "Révélé au monde dans les années 1980 par le tournage de Greystoke (Tarzan) avec Christophe Lambert, Ekom-Nkam rayonne à l’international et a accueilli en décembre 2026 le lancement officiel de la saison touristique 2027 des aires culturelles Sawa et Grassfields.",
   },
   {
     title: "Mobilisation CODENKAM",

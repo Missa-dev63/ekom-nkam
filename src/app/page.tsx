@@ -1,4 +1,5 @@
 import { HeroCinematic } from "@/components/home/HeroCinematic";
+import { Season2027Highlight } from "@/components/home/Season2027Highlight";
 import { HistoryOriginsSection } from "@/components/home/HistoryOriginsSection";
 import { HorizontalShowcase } from "@/components/home/HorizontalShowcase";
 import { CultureMagazine } from "@/components/home/CultureMagazine";
@@ -42,6 +43,7 @@ export default function HomePage() {
         }}
       />
       <HeroCinematic {...home.hero} />
+      <Season2027Highlight />
       <HistoryOriginsSection />
       <HorizontalShowcase />
       <CultureMagazine />
